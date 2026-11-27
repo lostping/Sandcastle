@@ -1,0 +1,480 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Language_Title" xml:space="preserve"><value>Sprache</value></data>
+  <data name="Language_Label" xml:space="preserve"><value>Sprache</value></data>
+  <data name="Language_RestartQuestion" xml:space="preserve"><value>Die neue Sprache wird beim nächsten Start des Programms verwendet.
+
+Jetzt neu starten?</value></data>
+  <data name="Profile_DefaultName" xml:space="preserve"><value>Neue Sandbox</value></data>
+  <data name="Wsb_InvalidXml" xml:space="preserve"><value>Die Datei ist kein gültiges XML: {0}</value></data>
+  <data name="Wsb_Empty" xml:space="preserve"><value>Die Datei ist leer.</value></data>
+  <data name="Wsb_UnexpectedRoot" xml:space="preserve"><value>Unerwartetes Wurzelelement &lt;{0}&gt;. Erwartet wird &lt;Configuration&gt;.</value></data>
+  <data name="Wsb_InvalidMemory" xml:space="preserve"><value>Ungültiger Arbeitsspeicher-Wert „{0}“ wurde ignoriert.</value></data>
+  <data name="Wsb_FolderWithoutHost" xml:space="preserve"><value>Ein freigegebener Ordner ohne &lt;HostFolder&gt; wurde übersprungen.</value></data>
+  <data name="Wsb_UnknownElement" xml:space="preserve"><value>Unbekannte Einstellung &lt;{0}&gt; wurde ignoriert.</value></data>
+  <data name="Wsb_InvalidValue" xml:space="preserve"><value>Ungültiger Wert „{0}“ für &lt;{1}&gt;, verwende „Default“.</value></data>
+  <data name="Feature_Networking_Title" xml:space="preserve"><value>Netzwerk &amp; Internet</value></data>
+  <data name="Feature_Networking_Summary" xml:space="preserve"><value>Legt fest, ob die Sandbox ins Internet und ins lokale Netzwerk darf.</value></data>
+  <data name="Feature_Networking_On" xml:space="preserve"><value>Die Sandbox kann Webseiten öffnen, Dateien herunterladen und Geräte in Ihrem Heimnetz (z. B. Router, NAS, Drucker) erreichen.</value></data>
+  <data name="Feature_Networking_Off" xml:space="preserve"><value>Die Sandbox ist komplett offline. Ideal, um verdächtige Dateien zu öffnen, ohne dass diese „nach Hause telefonieren“ oder sich im Netzwerk ausbreiten können.</value></data>
+  <data name="Feature_Networking_Tip" xml:space="preserve"><value>Für das Testen unbekannter Programme oder Dateien: deaktivieren. Zum sicheren Surfen: aktiviert lassen.</value></data>
+  <data name="Feature_Networking_Risk" xml:space="preserve"><value>Ein aktiviertes Netzwerk erlaubt Schadsoftware in der Sandbox, Ihr lokales Netzwerk zu erreichen.</value></data>
+  <data name="Feature_ClipboardRedirection_Title" xml:space="preserve"><value>Zwischenablage teilen</value></data>
+  <data name="Feature_ClipboardRedirection_Summary" xml:space="preserve"><value>Erlaubt Kopieren &amp; Einfügen zwischen Ihrem PC und der Sandbox.</value></data>
+  <data name="Feature_ClipboardRedirection_On" xml:space="preserve"><value>Text und Dateien können mit Strg+C / Strg+V zwischen Ihrem PC und der Sandbox ausgetauscht werden.</value></data>
+  <data name="Feature_ClipboardRedirection_Off" xml:space="preserve"><value>Die Zwischenablage ist getrennt. Es kann nichts (versehentlich) aus der Sandbox heraus oder in sie hinein kopiert werden.</value></data>
+  <data name="Feature_ClipboardRedirection_Tip" xml:space="preserve"><value>Bequem für den Alltag. Bei der Analyse verdächtiger Dateien deaktivieren.</value></data>
+  <data name="Feature_PrinterRedirection_Title" xml:space="preserve"><value>Drucker</value></data>
+  <data name="Feature_PrinterRedirection_Summary" xml:space="preserve"><value>Stellt die Drucker Ihres PCs in der Sandbox zur Verfügung.</value></data>
+  <data name="Feature_PrinterRedirection_On" xml:space="preserve"><value>Programme in der Sandbox können auf Ihren Druckern drucken.</value></data>
+  <data name="Feature_PrinterRedirection_Off" xml:space="preserve"><value>In der Sandbox stehen keine Drucker zur Verfügung.</value></data>
+  <data name="Feature_PrinterRedirection_Tip" xml:space="preserve"><value>Nur aktivieren, wenn Sie aus der Sandbox heraus drucken müssen.</value></data>
+  <data name="Feature_AudioInput_Title" xml:space="preserve"><value>Mikrofon</value></data>
+  <data name="Feature_AudioInput_Summary" xml:space="preserve"><value>Gibt das Mikrofon Ihres PCs an die Sandbox weiter.</value></data>
+  <data name="Feature_AudioInput_On" xml:space="preserve"><value>Programme in der Sandbox können Ihr Mikrofon benutzen (z. B. für Videokonferenzen).</value></data>
+  <data name="Feature_AudioInput_Off" xml:space="preserve"><value>Die Sandbox kann nicht auf Ihr Mikrofon zugreifen. Die Tonausgabe (Lautsprecher) funktioniert trotzdem.</value></data>
+  <data name="Feature_AudioInput_Tip" xml:space="preserve"><value>Deaktivieren, wenn Sie kein Mikrofon brauchen – schützt Ihre Privatsphäre.</value></data>
+  <data name="Feature_AudioInput_Risk" xml:space="preserve"><value>Schadsoftware könnte bei aktiviertem Mikrofon mithören.</value></data>
+  <data name="Feature_VideoInput_Title" xml:space="preserve"><value>Webcam</value></data>
+  <data name="Feature_VideoInput_Summary" xml:space="preserve"><value>Gibt die Kamera Ihres PCs an die Sandbox weiter.</value></data>
+  <data name="Feature_VideoInput_On" xml:space="preserve"><value>Programme in der Sandbox können Ihre Webcam benutzen.</value></data>
+  <data name="Feature_VideoInput_Off" xml:space="preserve"><value>Die Sandbox kann nicht auf Ihre Kamera zugreifen.</value></data>
+  <data name="Feature_VideoInput_Tip" xml:space="preserve"><value>Nur aktivieren, wenn Sie die Kamera in der Sandbox wirklich benötigen.</value></data>
+  <data name="Feature_VideoInput_Risk" xml:space="preserve"><value>Schadsoftware könnte bei aktivierter Kamera mitfilmen.</value></data>
+  <data name="Feature_VGpu_Title" xml:space="preserve"><value>Grafikbeschleunigung (vGPU)</value></data>
+  <data name="Feature_VGpu_Summary" xml:space="preserve"><value>Lässt die Sandbox die Grafikkarte Ihres PCs mitbenutzen.</value></data>
+  <data name="Feature_VGpu_On" xml:space="preserve"><value>Fenster, Videos und 3D-Anwendungen laufen flüssig, weil die echte Grafikkarte verwendet wird.</value></data>
+  <data name="Feature_VGpu_Off" xml:space="preserve"><value>Die Grafik wird per Software berechnet (WARP). Das ist langsamer, aber die Sandbox hat keinen Zugriff auf die Grafikkarte.</value></data>
+  <data name="Feature_VGpu_Tip" xml:space="preserve"><value>Für normale Nutzung aktiviert lassen. Für maximale Isolation deaktivieren. Wichtig: Bleibt die Sandbox beim Laden hängen oder meldet „Die Verbindung mit der Windows-Sandbox-Umgebung wurde getrennt“, liegt das häufig am Grafiktreiber – stellen Sie diese Einstellung dann auf „Deaktiviert“.</value></data>
+  <data name="Feature_VGpu_Risk" xml:space="preserve"><value>Der gemeinsame Grafikkartenzugriff vergrößert die Angriffsfläche der Sandbox etwas.</value></data>
+  <data name="Feature_ProtectedClient_Title" xml:space="preserve"><value>Geschützter Client</value></data>
+  <data name="Feature_ProtectedClient_Summary" xml:space="preserve"><value>Führt das Sandbox-Fenster mit zusätzlicher Isolation (AppContainer) aus.</value></data>
+  <data name="Feature_ProtectedClient_On" xml:space="preserve"><value>Das Fenster, über das Sie die Sandbox sehen und bedienen, läuft selbst in einer abgeschotteten Umgebung. Das erschwert Angriffe, die aus der Sandbox ausbrechen wollen. Kopieren &amp; Einfügen von Dateien ist dabei eingeschränkt.</value></data>
+  <data name="Feature_ProtectedClient_Off" xml:space="preserve"><value>Das Sandbox-Fenster läuft als normales Programm auf Ihrem PC.</value></data>
+  <data name="Feature_ProtectedClient_Tip" xml:space="preserve"><value>Für den Umgang mit potenziell gefährlichen Dateien aktivieren.</value></data>
+  <data name="Val_NameMissing" xml:space="preserve"><value>Bitte geben Sie der Konfiguration einen Namen.</value></data>
+  <data name="Val_MemoryLow" xml:space="preserve"><value>Mit {0} MB Arbeitsspeicher läuft die Sandbox sehr langsam. Windows erhöht zu kleine Werte beim Start automatisch auf das Minimum.</value></data>
+  <data name="Val_MemoryHigh" xml:space="preserve"><value>Die Sandbox soll {0} MB erhalten – Ihr PC hat nur etwa {1} MB. Ihr PC könnte dadurch sehr langsam werden.</value></data>
+  <data name="Val_FolderNotSelected" xml:space="preserve"><value>Ordner {0}: Es wurde kein Ordner auf Ihrem PC ausgewählt.</value></data>
+  <data name="Val_FolderNotAbsolute" xml:space="preserve"><value>Ordner „{0}“: Bitte einen vollständigen Pfad angeben (z. B. C:\Daten).</value></data>
+  <data name="Val_FolderMissing" xml:space="preserve"><value>Ordner „{0}“ existiert nicht – ohne ihn kann Windows Sandbox nicht starten.</value></data>
+  <data name="Val_TargetNotAbsolute" xml:space="preserve"><value>Ordner „{0}“: Das Ziel in der Sandbox muss ein vollständiger Pfad sein (z. B. C:\Daten).</value></data>
+  <data name="Val_TargetDuplicate" xml:space="preserve"><value>Ordner „{0}“: Das Ziel „{1}“ wird bereits von einem anderen Ordner verwendet.</value></data>
+  <data name="Val_FolderWritableSensitive" xml:space="preserve"><value>Ordner „{0}“ ist beschreibbar freigegeben. Programme in der Sandbox können dort Dateien ändern oder löschen – auch auf Ihrem echten PC. Erwägen Sie „Nur lesen“.</value></data>
+  <data name="Val_NetworkAndWritable" xml:space="preserve"><value>Netzwerk ist aktiv und mindestens ein Ordner ist beschreibbar. Für unbekannte Programme ist „Nur lesen“ sicherer.</value></data>
+  <data name="Val_ProtectedClipboard" xml:space="preserve"><value>Mit „Geschützter Client“ ist das Kopieren von Dateien über die Zwischenablage eingeschränkt.</value></data>
+  <data name="Val_LogonMultiline" xml:space="preserve"><value>Der Startbefehl darf nur aus einer Zeile bestehen. Für mehrere Befehle verwenden Sie ein Skript in einem freigegebenen Ordner.</value></data>
+  <data name="Val_TargetReserved" xml:space="preserve"><value>Das Ziel „{0}“ ist für die automatische Programminstallation reserviert. Bitte wählen Sie ein anderes Ziel.</value></data>
+  <data name="Val_PackageNotSilent" xml:space="preserve"><value>„{0}“ unterstützt keine bekannte automatische Installation. In der Sandbox erscheint eventuell ein Installationsfenster, das Sie selbst bestätigen müssen.</value></data>
+  <data name="Val_PackagesMissing" xml:space="preserve"><value>Noch nicht heruntergeladen: {0}. Das geschieht automatisch vor dem ersten Start (einmalig).</value></data>
+  <data name="Val_PackagesMissingNoWinget" xml:space="preserve"><value>Noch nicht heruntergeladen: {0}.</value></data>
+  <data name="Tpl_Empty_Name" xml:space="preserve"><value>Leer (Windows-Standard)</value></data>
+  <data name="Tpl_Empty_Desc" xml:space="preserve"><value>Alle Einstellungen auf den Vorgaben von Windows. Ein guter Ausgangspunkt, wenn Sie alles selbst festlegen möchten.</value></data>
+  <data name="Tpl_Browse_Name" xml:space="preserve"><value>Sicher surfen</value></data>
+  <data name="Tpl_Browse_Desc" xml:space="preserve"><value>Internet ist an, aber Mikrofon, Kamera und Drucker sind aus. Nichts, was Sie hier tun, bleibt nach dem Schließen erhalten.</value></data>
+  <data name="Tpl_Browse_ProfileDesc" xml:space="preserve"><value>Webseiten öffnen, ohne Spuren auf dem PC zu hinterlassen.</value></data>
+  <data name="Tpl_Test_Name" xml:space="preserve"><value>Software testen</value></data>
+  <data name="Tpl_Test_Desc" xml:space="preserve"><value>Ihr Downloads-Ordner wird schreibgeschützt eingebunden und beim Start geöffnet. 7-Zip und Notepad++ werden automatisch installiert. So können Sie Installationsdateien gefahrlos ausprobieren.</value></data>
+  <data name="Tpl_Test_ProfileDesc" xml:space="preserve"><value>Programme aus dem Downloads-Ordner gefahrlos ausprobieren.</value></data>
+  <data name="Tpl_Tools_Name" xml:space="preserve"><value>Werkzeugkasten</value></data>
+  <data name="Tpl_Tools_Desc" xml:space="preserve"><value>Eine Sandbox mit nützlichen Werkzeugen: 7-Zip, Notepad++, Everything, WinMerge sowie Process Explorer und Process Monitor zur Analyse.</value></data>
+  <data name="Tpl_Tools_ProfileDesc" xml:space="preserve"><value>Saubere Umgebung mit den wichtigsten Werkzeugen.</value></data>
+  <data name="Tpl_Isolated_Name" xml:space="preserve"><value>Maximale Isolation</value></data>
+  <data name="Tpl_Isolated_Desc" xml:space="preserve"><value>Kein Netzwerk, keine Zwischenablage, keine Geräte, keine Grafikkarte, geschützter Client. Für verdächtige Dateien und Analysen.</value></data>
+  <data name="Tpl_Isolated_ProfileDesc" xml:space="preserve"><value>Komplett abgeschottet – für verdächtige Dateien.</value></data>
+  <data name="Logon_Explorer_Title" xml:space="preserve"><value>Freigegebenen Ordner im Explorer öffnen</value></data>
+  <data name="Logon_Explorer_Desc" xml:space="preserve"><value>Öffnet nach dem Start ein Explorer-Fenster mit dem ersten freigegebenen Ordner.</value></data>
+  <data name="Logon_PowerShell_Title" xml:space="preserve"><value>PowerShell-Skript ausführen</value></data>
+  <data name="Logon_PowerShell_Desc" xml:space="preserve"><value>Führt das Skript setup.ps1 aus dem ersten freigegebenen Ordner aus – z. B. um Programme automatisch zu installieren.</value></data>
+  <data name="Logon_Batch_Title" xml:space="preserve"><value>Batch-Datei ausführen</value></data>
+  <data name="Logon_Batch_Desc" xml:space="preserve"><value>Führt setup.cmd aus dem ersten freigegebenen Ordner aus.</value></data>
+  <data name="Logon_Setup_Title" xml:space="preserve"><value>Programm installieren (Setup starten)</value></data>
+  <data name="Logon_Setup_Desc" xml:space="preserve"><value>Startet eine Installationsdatei aus dem ersten freigegebenen Ordner. Ersetzen Sie „setup.exe“ durch den echten Dateinamen.</value></data>
+  <data name="Logon_Cmd_Title" xml:space="preserve"><value>Eingabeaufforderung öffnen</value></data>
+  <data name="Logon_Cmd_Desc" xml:space="preserve"><value>Öffnet ein Konsolenfenster auf dem Desktop der Sandbox.</value></data>
+  <data name="Launch_InstallHelp" xml:space="preserve"><value>Windows Sandbox ist auf diesem PC nicht aktiviert.
+
+So aktivieren Sie sie:
+1. Startmenü öffnen und „Windows-Features aktivieren oder deaktivieren“ eingeben.
+2. Den Haken bei „Windows-Sandbox“ setzen und mit OK bestätigen.
+3. Den PC neu starten.
+
+Voraussetzungen: Windows 10/11 Pro, Enterprise oder Education sowie aktivierte Virtualisierung im BIOS/UEFI.</value></data>
+  <data name="Launch_HasErrors" xml:space="preserve"><value>Die Konfiguration enthält Fehler:</value></data>
+  <data name="Launch_PackagesMissing" xml:space="preserve"><value>Diese Programme sind noch nicht heruntergeladen:</value></data>
+  <data name="Launch_WriteFailed" xml:space="preserve"><value>Die Startdatei konnte nicht geschrieben werden: {0}</value></data>
+  <data name="Launch_PackageNotDownloaded" xml:space="preserve"><value>„{0}“ ist nicht heruntergeladen.</value></data>
+  <data name="Launch_Starting" xml:space="preserve"><value>„{0}“ wird gestartet …</value></data>
+  <data name="Launch_StartFailed" xml:space="preserve"><value>Windows Sandbox konnte nicht gestartet werden: {0}</value></data>
+  <data name="PkgType_Msi" xml:space="preserve"><value>MSI-Installer</value></data>
+  <data name="PkgType_Msix" xml:space="preserve"><value>App-Paket (MSIX)</value></data>
+  <data name="PkgType_Portable" xml:space="preserve"><value>Portable – ohne Installation</value></data>
+  <data name="Pkg_InUse" xml:space="preserve"><value>Die alte Version von „{0}“ ist gerade in Benutzung (läuft eine Sandbox?). Schließen Sie die Sandbox und versuchen Sie es erneut.</value></data>
+  <data name="Pkg_DownloadFailed" xml:space="preserve"><value>„{0}“ konnte nicht heruntergeladen werden (winget-Code {1}).</value></data>
+  <data name="Pkg_NoManifest" xml:space="preserve"><value>Keine Paketbeschreibung (.yaml) gefunden.</value></data>
+  <data name="Pkg_NoInstaller" xml:space="preserve"><value>Keine Installationsdatei gefunden.</value></data>
+  <data name="Pkg_BadManifest" xml:space="preserve"><value>Unerwartetes Format der Paketbeschreibung.</value></data>
+  <data name="Winget_NotAvailable" xml:space="preserve"><value>Der Windows-Paket-Manager (winget) wurde auf diesem PC nicht gefunden. Installieren bzw. aktualisieren Sie den „App-Installer“ aus dem Microsoft Store.</value></data>
+  <data name="Winget_StartFailed" xml:space="preserve"><value>winget konnte nicht gestartet werden.</value></data>
+  <data name="Links_LauncherNotFound" xml:space="preserve"><value>Der Sandcastle-Starter wurde nicht gefunden.</value></data>
+  <data name="Links_NoScriptHost" xml:space="preserve"><value>Windows Script Host ist nicht verfügbar.</value></data>
+  <data name="Links_ShortcutDescription" xml:space="preserve"><value>Windows Sandbox „{0}“ starten</value></data>
+  <data name="Script_WindowTitle" xml:space="preserve"><value>Sandcastle – Programme werden installiert</value></data>
+  <data name="Script_Header" xml:space="preserve"><value>Sandcastle installiert {0} Programm(e). Bitte warten Sie, bis dieses Fenster sich schließt.</value></data>
+  <data name="Script_Installing" xml:space="preserve"><value>[{0}/{1}] {2} wird installiert ...</value></data>
+  <data name="Script_Done" xml:space="preserve"><value>fertig.</value></data>
+  <data name="Script_Error" xml:space="preserve"><value>FEHLER:</value></data>
+  <data name="Script_ExitCode" xml:space="preserve"><value>Rückgabecode</value></data>
+  <data name="Script_AllInstalled" xml:space="preserve"><value>Alle Programme wurden installiert.</value></data>
+  <data name="Script_NotInstalled" xml:space="preserve"><value>Nicht installiert:</value></data>
+  <data name="Script_LogOnDesktop" xml:space="preserve"><value>Das Protokoll liegt auf dem Desktop: Sandcastle-Installation.log</value></data>
+  <data name="Script_LogonFailed" xml:space="preserve"><value>Startbefehl fehlgeschlagen:</value></data>
+  <data name="Script_LogonCommand" xml:space="preserve"><value>Startbefehl</value></data>
+  <data name="Script_PressEnter" xml:space="preserve"><value>Eingabetaste drücken, um dieses Fenster zu schließen</value></data>
+  <data name="Script_SacOff" xml:space="preserve"><value>Smart App Control (Auswertungsmodus) für die Installation deaktiviert.</value></data>
+  <data name="Script_SacUnchanged" xml:space="preserve"><value>Smart App Control unverändert:</value></data>
+  <data name="Sugg_7zip" xml:space="preserve"><value>Archive entpacken und erstellen (ZIP, 7z, RAR …)</value></data>
+  <data name="Sugg_Notepadpp" xml:space="preserve"><value>Komfortabler Texteditor, ideal für Skripte und Logdateien</value></data>
+  <data name="Sugg_Vlc" xml:space="preserve"><value>Spielt nahezu jedes Video- und Audioformat ab</value></data>
+  <data name="Sugg_Browser" xml:space="preserve"><value>Webbrowser</value></data>
+  <data name="Sugg_Sumatra" xml:space="preserve"><value>Schlanker PDF-Betrachter</value></data>
+  <data name="Sugg_Everything" xml:space="preserve"><value>Dateien blitzschnell finden</value></data>
+  <data name="Sugg_WinMerge" xml:space="preserve"><value>Dateien und Ordner vergleichen</value></data>
+  <data name="Sugg_VsCode" xml:space="preserve"><value>Code-Editor</value></data>
+  <data name="Sugg_Git" xml:space="preserve"><value>Versionsverwaltung (inkl. Git Bash)</value></data>
+  <data name="Sugg_Python" xml:space="preserve"><value>Programmiersprache</value></data>
+  <data name="Sugg_PowerShell" xml:space="preserve"><value>Moderne PowerShell</value></data>
+  <data name="Sugg_VcRedist" xml:space="preserve"><value>Wird von vielen Programmen benötigt</value></data>
+  <data name="Sugg_DotNet" xml:space="preserve"><value>Für Programme, die auf .NET 8 basieren</value></data>
+  <data name="Sugg_ProcExp" xml:space="preserve"><value>Laufende Prozesse genau untersuchen (Sysinternals)</value></data>
+  <data name="Sugg_ProcMon" xml:space="preserve"><value>Datei-, Registry- und Prozesszugriffe mitschneiden (Sysinternals)</value></data>
+  <data name="Sugg_Autoruns" xml:space="preserve"><value>Autostart-Einträge anzeigen (Sysinternals)</value></data>
+  <data name="Sugg_SystemInformer" xml:space="preserve"><value>Prozesse, Dienste und Netzwerk analysieren</value></data>
+  <data name="Common_Cancel" xml:space="preserve"><value>Abbrechen</value></data>
+  <data name="Common_Close" xml:space="preserve"><value>Schließen</value></data>
+  <data name="Dlg_SaveChanges" xml:space="preserve"><value>Die Konfiguration „{0}“ wurde geändert.
+
+Möchten Sie die Änderungen speichern?</value></data>
+  <data name="Dlg_SaveChanges_Title" xml:space="preserve"><value>Ungespeicherte Änderungen</value></data>
+  <data name="Dlg_UnexpectedError" xml:space="preserve"><value>Ein unerwarteter Fehler ist aufgetreten:
+
+{0}</value></data>
+  <data name="Dl_WindowTitle" xml:space="preserve"><value>Programme herunterladen – Sandcastle</value></data>
+  <data name="Dl_Title" xml:space="preserve"><value>Programme herunterladen</value></data>
+  <data name="Dl_Intro" xml:space="preserve"><value>Sandcastle lädt die Installationsdateien mit dem Windows-Paket-Manager (winget) auf Ihren PC. Beim Start der Sandbox werden sie von dort aus installiert – ohne erneuten Download. Mit dem Herunterladen akzeptieren Sie die Lizenzbedingungen der jeweiligen Programme.</value></data>
+  <data name="Dl_Waiting" xml:space="preserve"><value>Wartet …</value></data>
+  <data name="Dl_Downloading" xml:space="preserve"><value>Wird heruntergeladen …</value></data>
+  <data name="Dl_Ready" xml:space="preserve"><value>Version {0} · {1}</value></data>
+  <data name="Dl_Cancelled" xml:space="preserve"><value>Abgebrochen</value></data>
+  <data name="Dl_Finished" xml:space="preserve"><value>Fertig.</value></data>
+  <data name="Dl_FailedCount" xml:space="preserve"><value>{0} Programm(e) konnten nicht heruntergeladen werden.</value></data>
+  <data name="Dl_HeadlineOne" xml:space="preserve"><value>„{0}“ wird heruntergeladen</value></data>
+  <data name="Dl_HeadlineMany" xml:space="preserve"><value>{0} Programme werden heruntergeladen</value></data>
+  <data name="Dl_ReadyOne" xml:space="preserve"><value>„{0}“ ist bereit</value></data>
+  <data name="Dl_ReadyMany" xml:space="preserve"><value>{0} Programme sind bereit</value></data>
+  <data name="Dl_NotAll" xml:space="preserve"><value>Nicht alle Programme konnten heruntergeladen werden</value></data>
+  <data name="Dl_AskDownload" xml:space="preserve"><value>Diese Programme müssen vor dem ersten Start einmalig heruntergeladen werden:
+
+{0}
+
+Jetzt herunterladen?</value></data>
+  <data name="Ed_WindowTitle" xml:space="preserve"><value>Sandcastle Editor – Windows-Sandbox-Konfigurationen</value></data>
+  <data name="Ed_MoreInfo" xml:space="preserve"><value>Mehr erfahren</value></data>
+  <data name="Ed_SwitchedOn" xml:space="preserve"><value>Eingeschaltet</value></data>
+  <data name="Ed_SwitchedOff" xml:space="preserve"><value>Ausgeschaltet</value></data>
+  <data name="Ed_Recommendation" xml:space="preserve"><value>Empfehlung</value></data>
+  <data name="Ed_WsbName" xml:space="preserve"><value>Name in der .wsb-Datei:</value></data>
+  <data name="Ed_RemoveShareTip" xml:space="preserve"><value>Freigabe entfernen (der Ordner selbst bleibt erhalten)</value></data>
+  <data name="Ed_Remove" xml:space="preserve"><value>Entfernen</value></data>
+  <data name="Ed_FolderMissing" xml:space="preserve"><value>Dieser Ordner existiert nicht. Windows Sandbox startet nur, wenn alle freigegebenen Ordner vorhanden sind.</value></data>
+  <data name="Ed_HostFolder" xml:space="preserve"><value>Ordner auf Ihrem PC</value></data>
+  <data name="Ed_SelectFolderTip" xml:space="preserve"><value>Ordner auswählen</value></data>
+  <data name="Ed_Browse" xml:space="preserve"><value>Durchsuchen…</value></data>
+  <data name="Ed_EnvVarsAllowed" xml:space="preserve"><value>Umgebungsvariablen wie %USERPROFILE%\Downloads sind erlaubt.</value></data>
+  <data name="Ed_SandboxTarget" xml:space="preserve"><value>Ziel in der Sandbox (optional)</value></data>
+  <data name="Ed_SandboxTargetShort" xml:space="preserve"><value>Ziel in der Sandbox</value></data>
+  <data name="Ed_ToDesktop" xml:space="preserve"><value>Auf den Desktop</value></data>
+  <data name="Ed_ToDesktopTip" xml:space="preserve"><value>Leer lassen: Der Ordner erscheint auf dem Desktop der Sandbox.</value></data>
+  <data name="Ed_UnderC" xml:space="preserve"><value>Unter C:\</value></data>
+  <data name="Ed_UnderCTip" xml:space="preserve"><value>Kurzer Pfad, praktisch für Startbefehle und Skripte.</value></data>
+  <data name="Ed_AppearsAs" xml:space="preserve"><value>Erscheint in der Sandbox als:</value></data>
+  <data name="Ed_ReadOnlyRecommended" xml:space="preserve"><value>Nur lesen (empfohlen)</value></data>
+  <data name="Ed_Subtitle" xml:space="preserve"><value>Konfigurationen erstellen und bearbeiten</value></data>
+  <data name="Ed_NewTip" xml:space="preserve"><value>Neue Konfiguration aus einer Vorlage (Strg+N)</value></data>
+  <data name="Ed_New" xml:space="preserve"><value>Neue Konfiguration</value></data>
+  <data name="Ed_ImportTip" xml:space="preserve"><value>Eine vorhandene .wsb-Datei übernehmen</value></data>
+  <data name="Ed_ImportEllipsis" xml:space="preserve"><value>.wsb-Datei importieren…</value></data>
+  <data name="Ed_SavedConfigs" xml:space="preserve"><value>Gespeicherte Konfigurationen</value></data>
+  <data name="Ed_OpenLauncherTip" xml:space="preserve"><value>Den Sandcastle-Starter öffnen</value></data>
+  <data name="Ed_OpenLauncher" xml:space="preserve"><value>Starter öffnen</value></data>
+  <data name="Ed_OpenStorage" xml:space="preserve"><value>Speicherort öffnen</value></data>
+  <data name="Ed_NoConfigs" xml:space="preserve"><value>Noch keine Konfigurationen vorhanden. Klicken Sie auf „Neue Konfiguration“.</value></data>
+  <data name="Ed_Welcome" xml:space="preserve"><value>Willkommen bei Sandcastle</value></data>
+  <data name="Ed_WelcomeText" xml:space="preserve"><value>Windows Sandbox ist ein leeres, abgeschottetes Windows, das in einem Fenster auf Ihrem PC läuft. Alles, was Sie darin tun – Programme installieren, Dateien öffnen, im Internet surfen – wird beim Schließen vollständig gelöscht. Ihr eigentlicher PC bleibt unberührt.</value></data>
+  <data name="Ed_HowItWorks" xml:space="preserve"><value>So funktioniert Sandcastle</value></data>
+  <data name="Ed_Step1" xml:space="preserve"><value>1.  Erstellen Sie hier im Editor eine Konfiguration – z. B. aus einer Vorlage.</value></data>
+  <data name="Ed_Step2" xml:space="preserve"><value>2.  Legen Sie fest, was die Sandbox darf: Internet, Zwischenablage, Mikrofon, Ordner Ihres PCs …</value></data>
+  <data name="Ed_Step3" xml:space="preserve"><value>3.  Speichern Sie die Konfiguration.</value></data>
+  <data name="Ed_Step4" xml:space="preserve"><value>4.  Starten Sie sie jederzeit mit einem Klick im Sandcastle-Starter oder per Desktop-Verknüpfung.</value></data>
+  <data name="Ed_SandboxNotEnabled" xml:space="preserve"><value>Windows Sandbox ist auf diesem PC noch nicht aktiviert. Sie können trotzdem Konfigurationen erstellen. Zum Starten aktivieren Sie unter „Windows-Features aktivieren oder deaktivieren“ die „Windows-Sandbox“.</value></data>
+  <data name="Ed_CreateFirst" xml:space="preserve"><value>Erste Konfiguration erstellen</value></data>
+  <data name="Ed_Import" xml:space="preserve"><value>.wsb-Datei importieren</value></data>
+  <data name="Ed_Unsaved" xml:space="preserve"><value>Ungespeichert</value></data>
+  <data name="Ed_SaveTip" xml:space="preserve"><value>Speichern (Strg+S)</value></data>
+  <data name="Ed_Save" xml:space="preserve"><value>Speichern</value></data>
+  <data name="Ed_TestTip" xml:space="preserve"><value>Sandbox mit diesen Einstellungen sofort starten (F5) – auch ungespeichert</value></data>
+  <data name="Ed_Test" xml:space="preserve"><value>Testen</value></data>
+  <data name="Ed_RevertTip" xml:space="preserve"><value>Ungespeicherte Änderungen verwerfen</value></data>
+  <data name="Ed_DuplicateTip" xml:space="preserve"><value>Kopie dieser Konfiguration erstellen</value></data>
+  <data name="Ed_ExportTip" xml:space="preserve"><value>Als .wsb-Datei exportieren (zum Weitergeben oder für Doppelklick-Start)</value></data>
+  <data name="Ed_DeleteTip" xml:space="preserve"><value>Konfiguration löschen</value></data>
+  <data name="Ed_TabGeneral" xml:space="preserve"><value>Allgemein</value></data>
+  <data name="Ed_GeneralIntro" xml:space="preserve"><value>Eine Konfiguration legt fest, wie sich eine Windows Sandbox verhält: welche Ordner sie sieht, ob sie ins Internet darf, welche Geräte sie nutzen kann und was beim Start automatisch passiert. Gehen Sie die Reiter oben von links nach rechts durch – jede Einstellung ist dort erklärt. Was Sie nicht ändern, bleibt auf dem Windows-Standard.</value></data>
+  <data name="Ed_Name" xml:space="preserve"><value>Name</value></data>
+  <data name="Ed_NameHint" xml:space="preserve"><value>So erscheint die Konfiguration im Starter, z. B. „Online-Banking“ oder „Programme testen“.</value></data>
+  <data name="Ed_Description" xml:space="preserve"><value>Beschreibung (optional)</value></data>
+  <data name="Ed_DescriptionShort" xml:space="preserve"><value>Beschreibung</value></data>
+  <data name="Ed_DescriptionHint" xml:space="preserve"><value>Wofür ist diese Sandbox gedacht? Hilft Ihnen und anderen später bei der Auswahl.</value></data>
+  <data name="Ed_GoodToKnow" xml:space="preserve"><value>Gut zu wissen</value></data>
+  <data name="Ed_Know1" xml:space="preserve"><value>• Die Sandbox startet jedes Mal frisch. Alles, was Sie darin speichern oder installieren, ist nach dem Schließen weg – außer in freigegebenen Ordnern, die beschreibbar sind.</value></data>
+  <data name="Ed_Know2" xml:space="preserve"><value>• In der Sandbox heißt der Benutzer „WDAGUtilityAccount“. Dessen Desktop liegt unter C:\Users\WDAGUtilityAccount\Desktop.</value></data>
+  <data name="Ed_Know3" xml:space="preserve"><value>• Änderungen gelten ab dem nächsten Start. Eine bereits laufende Sandbox wird nicht verändert.</value></data>
+  <data name="Ed_TabFolders" xml:space="preserve"><value>Freigegebene Ordner</value></data>
+  <data name="Ed_FoldersHeadline" xml:space="preserve"><value>Ordner von Ihrem PC in der Sandbox sichtbar machen</value></data>
+  <data name="Ed_FoldersIntro" xml:space="preserve"><value>Normalerweise sieht die Sandbox keine einzige Ihrer Dateien. Hier können Sie gezielt Ordner freigeben, z. B. Ihren Downloads-Ordner, um eine heruntergeladene Datei gefahrlos in der Sandbox zu öffnen.</value></data>
+  <data name="Ed_FoldersWarning" xml:space="preserve"><value>Wichtig: Ist ein Ordner nicht schreibgeschützt („Nur lesen“), können Programme in der Sandbox die echten Dateien auf Ihrem PC verändern oder löschen. Diese Änderungen bleiben auch nach dem Schließen der Sandbox erhalten.</value></data>
+  <data name="Ed_AddFolder" xml:space="preserve"><value>Ordner hinzufügen…</value></data>
+  <data name="Ed_TabPrograms" xml:space="preserve"><value>Programme</value></data>
+  <data name="Ed_ProgramsHeadline" xml:space="preserve"><value>Programme bei jedem Start automatisch installieren</value></data>
+  <data name="Ed_ProgramsIntro" xml:space="preserve"><value>Die Sandbox startet immer mit einem leeren Windows – Programme wie 7-Zip oder Notepad++ fehlen also. Wählen Sie hier aus, was Sie brauchen. Sandcastle lädt die Installationsdateien einmalig mit dem Windows-Paket-Manager (winget) auf Ihren PC und installiert sie bei jedem Start automatisch in der Sandbox. Das funktioniert auch, wenn die Sandbox kein Internet hat.</value></data>
+  <data name="Ed_ProgramsProgress" xml:space="preserve"><value>Während der Installation sehen Sie in der Sandbox ein blaues Fenster mit dem Fortschritt. Jedes Programm dauert meist nur wenige Sekunden.</value></data>
+  <data name="Ed_WingetMissing" xml:space="preserve"><value>Der Windows-Paket-Manager (winget) wurde nicht gefunden. Installieren bzw. aktualisieren Sie den „App-Installer“ aus dem Microsoft Store.</value></data>
+  <data name="Ed_DownloadTip" xml:space="preserve"><value>Lädt die neuesten Versionen aller ausgewählten Programme herunter</value></data>
+  <data name="Ed_Download" xml:space="preserve"><value>Herunterladen / aktualisieren</value></data>
+  <data name="Ed_OpenPackagesTip" xml:space="preserve"><value>Ordner mit den heruntergeladenen Installationsdateien öffnen</value></data>
+  <data name="Ed_SelectedPrograms" xml:space="preserve"><value>Ausgewählte Programme</value></data>
+  <data name="Ed_RemoveProgramTip" xml:space="preserve"><value>Nicht mehr installieren</value></data>
+  <data name="Ed_MoveUpTip" xml:space="preserve"><value>Früher installieren (nach oben)</value></data>
+  <data name="Ed_Popular" xml:space="preserve"><value>Beliebte Programme</value></data>
+  <data name="Ed_AddToListTip" xml:space="preserve"><value>Zur Liste hinzufügen</value></data>
+  <data name="Ed_SearchMore" xml:space="preserve"><value>Weitere Programme suchen</value></data>
+  <data name="Ed_SearchHint" xml:space="preserve"><value>Durchsucht den winget-Katalog mit mehreren tausend Programmen. Programme aus dem Microsoft Store werden nicht unterstützt.</value></data>
+  <data name="Ed_Search" xml:space="preserve"><value>Suchen</value></data>
+  <data name="Ed_SearchBox" xml:space="preserve"><value>Programm suchen</value></data>
+  <data name="Ed_Add" xml:space="preserve"><value>Hinzufügen</value></data>
+  <data name="Ed_PkgKnow1" xml:space="preserve"><value>• Die Dateien liegen unter %LOCALAPPDATA%\Sandcastle\Packages und werden schreibgeschützt in die Sandbox eingebunden (C:\Sandcastle\Packages). Sie werden nur einmal heruntergeladen und von allen Konfigurationen gemeinsam genutzt.</value></data>
+  <data name="Ed_PkgKnow2" xml:space="preserve"><value>• „Herunterladen / aktualisieren“ holt die jeweils neueste Version und ersetzt die alte.</value></data>
+  <data name="Ed_PkgKnow3" xml:space="preserve"><value>• Benötigt ein Programm weitere Komponenten (z. B. die Visual C++ Runtime oder .NET), fügen Sie diese ebenfalls hinzu – und zwar weiter oben in der Liste.</value></data>
+  <data name="Ed_PkgKnow4" xml:space="preserve"><value>• Ihr eigener Startbefehl (Reiter „Startbefehl“) wird ausgeführt, nachdem alle Programme installiert sind.</value></data>
+  <data name="Ed_TabNetwork" xml:space="preserve"><value>Netzwerk &amp; Daten</value></data>
+  <data name="Ed_NetworkIntro" xml:space="preserve"><value>Diese Einstellungen bestimmen, auf welchen Wegen Daten in die Sandbox hinein und aus ihr heraus gelangen können. Je weniger Wege offen sind, desto sicherer – aber auch unbequemer.</value></data>
+  <data name="Ed_TabDevices" xml:space="preserve"><value>Geräte</value></data>
+  <data name="Ed_DevicesIntro" xml:space="preserve"><value>Hier legen Sie fest, welche Geräte Ihres PCs die Sandbox benutzen darf. Geben Sie nur frei, was Sie wirklich brauchen – das schützt Ihre Privatsphäre.</value></data>
+  <data name="Ed_TabPerformance" xml:space="preserve"><value>Leistung</value></data>
+  <data name="Ed_Memory" xml:space="preserve"><value>Arbeitsspeicher (RAM)</value></data>
+  <data name="Ed_MemoryShort" xml:space="preserve"><value>Arbeitsspeicher</value></data>
+  <data name="Ed_MemoryMb" xml:space="preserve"><value>Arbeitsspeicher in MB</value></data>
+  <data name="Ed_MemoryIntro" xml:space="preserve"><value>Wie viel Arbeitsspeicher die Sandbox höchstens benutzen darf. Mehr Speicher macht die Sandbox schneller, fehlt dann aber Ihrem PC, solange sie läuft.</value></data>
+  <data name="Ed_CustomMemory" xml:space="preserve"><value>Eigene Größe festlegen</value></data>
+  <data name="Ed_MemoryTip" xml:space="preserve"><value>Wert in Megabyte (1 GB = 1024 MB)</value></data>
+  <data name="Ed_MemoryInfo1" xml:space="preserve"><value>Ohne eigene Angabe erhält die Sandbox 4 GB. Für einfache Aufgaben wie Surfen reichen 4 GB, für größere Programme sind 6–8 GB angenehmer.</value></data>
+  <data name="Ed_MemoryInfo2" xml:space="preserve"><value>Ist der Wert zu klein, um Windows zu starten, erhöht Windows ihn beim Start automatisch auf das nötige Minimum.</value></data>
+  <data name="Ed_TabSecurity" xml:space="preserve"><value>Sicherheit</value></data>
+  <data name="Ed_SecurityIntro" xml:space="preserve"><value>Windows Sandbox ist schon von sich aus gut abgeschottet. Die folgende Einstellung erhöht den Schutz zusätzlich. Für maximale Sicherheit deaktivieren Sie außerdem Netzwerk, Zwischenablage und Grafikbeschleunigung und geben Ordner nur schreibgeschützt frei.</value></data>
+  <data name="Ed_TabLogon" xml:space="preserve"><value>Startbefehl</value></data>
+  <data name="Ed_LogonHeadline" xml:space="preserve"><value>Etwas automatisch ausführen, sobald die Sandbox bereit ist</value></data>
+  <data name="Ed_LogonIntro" xml:space="preserve"><value>Der Befehl wird innerhalb der Sandbox ausgeführt, direkt nach der Anmeldung. Damit können Sie z. B. einen freigegebenen Ordner öffnen oder ein Installationsskript starten. Pfade müssen so angegeben werden, wie sie in der Sandbox heißen – nicht wie auf Ihrem PC.</value></data>
+  <data name="Ed_LogonAfterPrograms" xml:space="preserve"><value>Da Sie im Reiter „Programme“ Programme ausgewählt haben, wird dieser Befehl erst ausgeführt, nachdem alle Programme installiert sind.</value></data>
+  <data name="Ed_Command" xml:space="preserve"><value>Befehl (optional)</value></data>
+  <data name="Ed_RemoveCommandTip" xml:space="preserve"><value>Befehl entfernen</value></data>
+  <data name="Ed_CommandHint" xml:space="preserve"><value>Leer lassen, wenn nichts automatisch passieren soll. Es ist genau ein Befehl möglich – für mehrere Schritte nutzen Sie ein Skript in einem freigegebenen Ordner.</value></data>
+  <data name="Ed_SharedPaths" xml:space="preserve"><value>Pfade Ihrer freigegebenen Ordner in der Sandbox</value></data>
+  <data name="Ed_SelectToCopy" xml:space="preserve"><value>Zum Kopieren markieren</value></data>
+  <data name="Ed_Templates" xml:space="preserve"><value>Vorlagen</value></data>
+  <data name="Ed_Apply" xml:space="preserve"><value>Übernehmen</value></data>
+  <data name="Ed_TabPreview" xml:space="preserve"><value>Vorschau (.wsb)</value></data>
+  <data name="Ed_PreviewIntro" xml:space="preserve"><value>Für Fortgeschrittene: So sieht die Konfiguration als .wsb-Datei aus, wie Windows Sandbox sie liest. Einstellungen auf „Windows-Standard“ werden weggelassen. Über „Exportieren“ in der Werkzeugleiste können Sie die Datei speichern und per Doppelklick starten.</value></data>
+  <data name="Ed_Check" xml:space="preserve"><value>Prüfung:</value></data>
+  <data name="New_WindowTitle" xml:space="preserve"><value>Neue Konfiguration – Sandcastle</value></data>
+  <data name="New_Question" xml:space="preserve"><value>Womit möchten Sie beginnen?</value></data>
+  <data name="New_Hint" xml:space="preserve"><value>Wählen Sie eine Vorlage. Sie können danach jede Einstellung anpassen.</value></data>
+  <data name="New_Create" xml:space="preserve"><value>Erstellen</value></data>
+  <data name="Ln_WindowTitle" xml:space="preserve"><value>Sandcastle Starter</value></data>
+  <data name="Ln_Intro" xml:space="preserve"><value>Wählen Sie eine Konfiguration und klicken Sie auf „Starten“. Alles, was Sie in der Sandbox tun, verschwindet beim Schließen wieder.</value></data>
+  <data name="Ln_NewTip" xml:space="preserve"><value>Neue Konfiguration im Editor anlegen</value></data>
+  <data name="Ln_New" xml:space="preserve"><value>Neu</value></data>
+  <data name="Ln_EditorTip" xml:space="preserve"><value>Sandcastle-Editor öffnen</value></data>
+  <data name="Ln_Editor" xml:space="preserve"><value>Editor</value></data>
+  <data name="Ln_OpenWsbTip" xml:space="preserve"><value>Eine beliebige .wsb-Datei starten</value></data>
+  <data name="Ln_OpenWsb" xml:space="preserve"><value>.wsb öffnen…</value></data>
+  <data name="Ln_OpenFeatures" xml:space="preserve"><value>Windows-Features öffnen</value></data>
+  <data name="Ln_NotEnabled" xml:space="preserve"><value>Windows Sandbox ist auf diesem PC nicht aktiviert. Aktivieren Sie das Feature „Windows-Sandbox“ und starten Sie den PC neu.</value></data>
+  <data name="Ln_FilterTip" xml:space="preserve"><value>Nach Name oder Beschreibung filtern</value></data>
+  <data name="Ln_SearchBox" xml:space="preserve"><value>Konfigurationen durchsuchen</value></data>
+  <data name="Ln_ShortcutTip" xml:space="preserve"><value>Verknüpfung auf dem Desktop erstellen</value></data>
+  <data name="Ln_EditTip" xml:space="preserve"><value>Im Editor bearbeiten</value></data>
+  <data name="Ln_StartTip" xml:space="preserve"><value>Windows Sandbox mit dieser Konfiguration starten</value></data>
+  <data name="Ln_Start" xml:space="preserve"><value>Starten</value></data>
+  <data name="Ln_Empty" xml:space="preserve"><value>Noch keine Konfigurationen</value></data>
+  <data name="Ln_EmptyText" xml:space="preserve"><value>Legen Sie im Sandcastle-Editor fest, wie Ihre Sandbox aussehen soll. Gespeicherte Konfigurationen erscheinen hier automatisch.</value></data>
+  <data name="Language_System" xml:space="preserve"><value>Windows-Sprache</value></data>
+  <data name="Opt_DefaultOn" xml:space="preserve"><value>Windows-Standard (an)</value></data>
+  <data name="Opt_DefaultOff" xml:space="preserve"><value>Windows-Standard (aus)</value></data>
+  <data name="Opt_Enabled" xml:space="preserve"><value>Aktiviert</value></data>
+  <data name="Opt_Disabled" xml:space="preserve"><value>Deaktiviert</value></data>
+  <data name="Opt_ResultOn" xml:space="preserve"><value>Ergebnis: eingeschaltet</value></data>
+  <data name="Opt_ResultOff" xml:space="preserve"><value>Ergebnis: ausgeschaltet</value></data>
+  <data name="Opt_DefaultIsOn" xml:space="preserve"><value>Wenn nichts festgelegt ist, ist diese Funktion eingeschaltet.</value></data>
+  <data name="Opt_DefaultIsOff" xml:space="preserve"><value>Wenn nichts festgelegt ist, ist diese Funktion ausgeschaltet.</value></data>
+  <data name="Folder_DefaultShareName" xml:space="preserve"><value>Freigabe</value></data>
+  <data name="Folder_NoneSelected" xml:space="preserve"><value>(noch kein Ordner gewählt)</value></data>
+  <data name="Folder_AccessReadOnly" xml:space="preserve"><value>Nur lesen – Programme in der Sandbox können die Dateien öffnen, aber nichts verändern oder löschen.</value></data>
+  <data name="Folder_AccessReadWrite" xml:space="preserve"><value>Lesen und schreiben – Änderungen in der Sandbox landen direkt im echten Ordner auf Ihrem PC!</value></data>
+  <data name="Folder_PickTitle" xml:space="preserve"><value>Ordner wählen, der in der Sandbox sichtbar sein soll</value></data>
+  <data name="Pkg_StatusMissing" xml:space="preserve"><value>Noch nicht heruntergeladen – geschieht automatisch vor dem ersten Start.</value></data>
+  <data name="Pkg_StatusReady" xml:space="preserve"><value>Bereit: Version {0} · {1} · geladen am {2}</value></data>
+  <data name="Pkg_WarnNotSilent" xml:space="preserve"><value>Für dieses Programm ist keine automatische Installation bekannt. In der Sandbox erscheint eventuell ein Installationsfenster.</value></data>
+  <data name="Pkg_InfoPortable" xml:space="preserve"><value>Portables Programm: wird nach C:\Tools entpackt und erhält eine Verknüpfung auf dem Desktop der Sandbox.</value></data>
+  <data name="Common_NoDescription" xml:space="preserve"><value>Keine Beschreibung</value></data>
+  <data name="Common_WsbFilter" xml:space="preserve"><value>Windows-Sandbox-Konfiguration (*.wsb)|*.wsb</value></data>
+  <data name="Common_AllFilesFilter" xml:space="preserve"><value>Alle Dateien (*.*)|*.*</value></data>
+  <data name="Common_AlreadyRunning" xml:space="preserve"><value>Es läuft bereits eine Windows Sandbox. Je nach Windows-Version kann nur eine Sandbox gleichzeitig laufen.
+
+Trotzdem starten?</value></data>
+  <data name="Common_OpenFeaturesQuestion" xml:space="preserve"><value>Soll das Fenster „Windows-Features“ jetzt geöffnet werden?</value></data>
+  <data name="Ed_Unnamed" xml:space="preserve"><value>(ohne Namen)</value></data>
+  <data name="Ed_NewNotSaved" xml:space="preserve"><value>Neu – noch nicht gespeichert</value></data>
+  <data name="Ed_LauncherNotFound" xml:space="preserve"><value>Der Sandcastle-Starter wurde nicht gefunden. Er muss im selben Ordner wie der Editor liegen.</value></data>
+  <data name="Ed_LoadErrors" xml:space="preserve"><value>Einige Konfigurationen konnten nicht gelesen werden:</value></data>
+  <data name="Ed_StatusCreated" xml:space="preserve"><value>Neue Konfiguration aus Vorlage „{0}“ erstellt. Vergessen Sie nicht zu speichern.</value></data>
+  <data name="Ed_CopyName" xml:space="preserve"><value>{0} (Kopie)</value></data>
+  <data name="Ed_StatusCopied" xml:space="preserve"><value>Kopie erstellt.</value></data>
+  <data name="Ed_NameRequired" xml:space="preserve"><value>Bitte geben Sie der Konfiguration zuerst einen Namen (Reiter „Allgemein“).</value></data>
+  <data name="Ed_StatusSaved" xml:space="preserve"><value>„{0}“ gespeichert ({1}). Sie erscheint jetzt im Starter.</value></data>
+  <data name="Ed_ConfirmRevert" xml:space="preserve"><value>Alle ungespeicherten Änderungen verwerfen?</value></data>
+  <data name="Ed_StatusReverted" xml:space="preserve"><value>Änderungen verworfen.</value></data>
+  <data name="Ed_ConfirmDelete" xml:space="preserve"><value>Soll die Konfiguration „{0}“ wirklich gelöscht werden?
+
+Dies kann nicht rückgängig gemacht werden.</value></data>
+  <data name="Ed_DeleteFailed" xml:space="preserve"><value>Löschen fehlgeschlagen:
+{0}</value></data>
+  <data name="Ed_StatusDeleted" xml:space="preserve"><value>„{0}“ gelöscht.</value></data>
+  <data name="Ed_ImportDialogTitle" xml:space="preserve"><value>Windows-Sandbox-Konfiguration importieren</value></data>
+  <data name="Ed_ImportTitle" xml:space="preserve"><value>Import</value></data>
+  <data name="Ed_ImportedWithNotes" xml:space="preserve"><value>Die Datei wurde importiert. Hinweise:</value></data>
+  <data name="Ed_StatusImported" xml:space="preserve"><value>„{0}“ importiert. Prüfen Sie die Einstellungen und speichern Sie.</value></data>
+  <data name="Ed_ImportFailed" xml:space="preserve"><value>Die Datei konnte nicht importiert werden:
+
+{0}</value></data>
+  <data name="Ed_ExportDialogTitle" xml:space="preserve"><value>Als Windows-Sandbox-Datei exportieren</value></data>
+  <data name="Ed_ExportedWithPrograms" xml:space="preserve"><value>Exportiert nach {0}. Hinweis: Die Programminstallation nutzt die Sandcastle-Ordner dieses PCs – die Datei funktioniert daher nur hier.</value></data>
+  <data name="Ed_Exported" xml:space="preserve"><value>Exportiert nach {0}. Die Datei kann per Doppelklick gestartet werden.</value></data>
+  <data name="Ed_ProgramsNone" xml:space="preserve"><value>Noch keine Programme ausgewählt. Die Sandbox startet mit einem leeren Windows.</value></data>
+  <data name="Ed_ProgramsOne" xml:space="preserve"><value>1 Programm wird bei jedem Start installiert.</value></data>
+  <data name="Ed_ProgramsMany" xml:space="preserve"><value>{0} Programme werden bei jedem Start installiert (in dieser Reihenfolge).</value></data>
+  <data name="Ed_Searching" xml:space="preserve"><value>Suche nach „{0}“ …</value></data>
+  <data name="Ed_SearchNoResults" xml:space="preserve"><value>Keine Programme zu „{0}“ gefunden. Versuchen Sie einen anderen Begriff.</value></data>
+  <data name="Ed_SearchResults" xml:space="preserve"><value>{0} Treffer. Achten Sie auf den Herausgeber in der ID (z. B. „Mozilla.Firefox“), um das richtige Programm zu wählen.</value></data>
+  <data name="Ed_SearchFailed" xml:space="preserve"><value>Die Suche ist fehlgeschlagen: {0}</value></data>
+  <data name="Ed_HostMemory" xml:space="preserve"><value>Ihr PC hat etwa {0} GB Arbeitsspeicher.</value></data>
+  <data name="Ed_MemoryValue" xml:space="preserve"><value>{0} GB ({1} MB)</value></data>
+  <data name="Ed_MemoryDefault" xml:space="preserve"><value>Windows-Standard: {0} GB</value></data>
+  <data name="Ed_IssuesNone" xml:space="preserve"><value>Alles in Ordnung – diese Konfiguration kann gestartet werden.</value></data>
+  <data name="Ed_IssuesErrors" xml:space="preserve"><value>{0} Fehler, {1} Hinweis(e) – Fehler müssen vor dem Start behoben werden.</value></data>
+  <data name="Ed_IssuesWarnings" xml:space="preserve"><value>{0} Hinweis(e) – die Sandbox kann trotzdem gestartet werden.</value></data>
+  <data name="Ed_FoldersNone" xml:space="preserve"><value>Noch keine Ordner freigegeben. Die Sandbox ist dann komplett von Ihren Dateien getrennt.</value></data>
+  <data name="Ed_FoldersOne" xml:space="preserve"><value>1 Ordner freigegeben.</value></data>
+  <data name="Ed_FoldersMany" xml:space="preserve"><value>{0} Ordner freigegeben.</value></data>
+  <data name="Badge_Internet" xml:space="preserve"><value>Internet</value></data>
+  <data name="Badge_InternetTip" xml:space="preserve"><value>Die Sandbox hat Netzwerk- und Internetzugang.</value></data>
+  <data name="Badge_Offline" xml:space="preserve"><value>Offline</value></data>
+  <data name="Badge_OfflineTip" xml:space="preserve"><value>Die Sandbox hat keinen Netzwerkzugang.</value></data>
+  <data name="Badge_FolderOne" xml:space="preserve"><value>1 Ordner</value></data>
+  <data name="Badge_FolderMany" xml:space="preserve"><value>{0} Ordner</value></data>
+  <data name="Badge_ReadOnly" xml:space="preserve"><value>nur lesen</value></data>
+  <data name="Badge_ReadWrite" xml:space="preserve"><value>lesen &amp; schreiben</value></data>
+  <data name="Badge_Writable" xml:space="preserve"><value>beschreibbar</value></data>
+  <data name="Badge_WritableTip" xml:space="preserve"><value>Mindestens ein Ordner kann aus der Sandbox heraus verändert werden.</value></data>
+  <data name="Badge_NoClipboard" xml:space="preserve"><value>Keine Zwischenablage</value></data>
+  <data name="Badge_NoClipboardTip" xml:space="preserve"><value>Kopieren &amp; Einfügen mit dem PC ist abgeschaltet.</value></data>
+  <data name="Badge_Protected" xml:space="preserve"><value>Geschützt</value></data>
+  <data name="Badge_ProtectedTip" xml:space="preserve"><value>Das Sandbox-Fenster läuft mit zusätzlicher Isolation.</value></data>
+  <data name="Badge_MicTip" xml:space="preserve"><value>Die Sandbox darf das Mikrofon verwenden.</value></data>
+  <data name="Badge_CamTip" xml:space="preserve"><value>Die Sandbox darf die Kamera verwenden.</value></data>
+  <data name="Badge_PrinterTip" xml:space="preserve"><value>Die Drucker des PCs sind in der Sandbox verfügbar.</value></data>
+  <data name="Badge_ProgramOne" xml:space="preserve"><value>1 Programm</value></data>
+  <data name="Badge_ProgramMany" xml:space="preserve"><value>{0} Programme</value></data>
+  <data name="Badge_ProgramsTip" xml:space="preserve"><value>Wird beim Start automatisch installiert:</value></data>
+  <data name="Badge_MemoryTip" xml:space="preserve"><value>Eigener Arbeitsspeicher-Wert.</value></data>
+  <data name="Ln_Modified" xml:space="preserve"><value>Geändert am {0}</value></data>
+  <data name="Ln_StatusNotEnabled" xml:space="preserve"><value>Windows Sandbox ist nicht aktiviert</value></data>
+  <data name="Ln_StatusRunning" xml:space="preserve"><value>Eine Sandbox läuft gerade</value></data>
+  <data name="Ln_StatusReady" xml:space="preserve"><value>Bereit</value></data>
+  <data name="Ln_LoadErrors" xml:space="preserve"><value>{0} Konfiguration(en) konnten nicht gelesen werden.</value></data>
+  <data name="Ln_MayTakeMoment" xml:space="preserve"><value>Das kann einen Moment dauern.</value></data>
+  <data name="Ln_CannotStart" xml:space="preserve"><value>„{0}“ kann nicht gestartet werden</value></data>
+  <data name="Ln_EditorNotFound" xml:space="preserve"><value>Der Sandcastle-Editor wurde nicht gefunden. Er muss im selben Ordner wie der Starter liegen.</value></data>
+  <data name="Ln_ShortcutCreated" xml:space="preserve"><value>Verknüpfung „{0}“ auf dem Desktop erstellt. Ein Doppelklick startet die Sandbox direkt.</value></data>
+  <data name="Ln_ShortcutFailed" xml:space="preserve"><value>Die Verknüpfung konnte nicht erstellt werden:
+{0}</value></data>
+  <data name="Ln_OpenWsbDialogTitle" xml:space="preserve"><value>Windows-Sandbox-Datei starten</value></data>
+  <data name="Ln_RunUsage" xml:space="preserve"><value>Aufruf: Sandcastle.Launcher.exe --run &lt;Name oder ID der Konfiguration&gt;</value></data>
+  <data name="Ln_RunNotFound" xml:space="preserve"><value>Die Konfiguration „{0}“ wurde nicht gefunden. Wurde sie gelöscht?</value></data>
+  <data name="Session_Running" xml:space="preserve"><value>„{0}“ läuft.</value></data>
+  <data name="Session_Ended" xml:space="preserve"><value>„{0}“ wurde beendet ({1}).</value></data>
+  <data name="Session_NotStarted" xml:space="preserve"><value>„{0}“ wurde nicht gestartet. Prüfen Sie, ob ein Windows-Sandbox-Fenster einen Fehler anzeigt.</value></data>
+  <data name="Ed_Backup" xml:space="preserve"><value>Konfigurationen sichern…</value></data>
+  <data name="Ed_BackupTip" xml:space="preserve"><value>Alle Konfigurationen in einer einzigen .zip-Datei sichern, z. B. um sie auf einen anderen PC mitzunehmen. Heruntergeladene Programme sind nicht enthalten; sie werden bei Bedarf neu heruntergeladen.</value></data>
+  <data name="Ed_Restore" xml:space="preserve"><value>Aus Sicherung wiederherstellen…</value></data>
+  <data name="Ed_RestoreTip" xml:space="preserve"><value>Konfigurationen aus einer Sandcastle-Sicherung (.zip) wiederherstellen</value></data>
+  <data name="Common_BackupFilter" xml:space="preserve"><value>Sandcastle-Sicherung (*.zip)|*.zip</value></data>
+  <data name="Ed_BackupTitle" xml:space="preserve"><value>Sicherung</value></data>
+  <data name="Ed_BackupDialogTitle" xml:space="preserve"><value>Konfigurationen sichern</value></data>
+  <data name="Ed_BackupNothing" xml:space="preserve"><value>Es gibt noch keine gespeicherten Konfigurationen, die gesichert werden könnten.</value></data>
+  <data name="Ed_StatusBackedUp" xml:space="preserve"><value>Konfigurationen gesichert: {0} – {1}</value></data>
+  <data name="Ed_BackupFailed" xml:space="preserve"><value>Die Sicherung konnte nicht erstellt werden:
+
+{0}</value></data>
+  <data name="Ed_RestoreTitle" xml:space="preserve"><value>Wiederherstellen</value></data>
+  <data name="Ed_RestoreDialogTitle" xml:space="preserve"><value>Sandcastle-Sicherung wiederherstellen</value></data>
+  <data name="Ed_RestoreFailed" xml:space="preserve"><value>Die Sicherung konnte nicht wiederhergestellt werden:
+
+{0}</value></data>
+  <data name="Ed_RestoreEmpty" xml:space="preserve"><value>Die Sicherung enthält keine lesbaren Konfigurationen.</value></data>
+  <data name="Ed_RestoreConflict" xml:space="preserve"><value>{0} der {1} Konfigurationen in der Sicherung sind bereits vorhanden.
+
+Ja – vorhandene Konfigurationen durch die gesicherten Fassungen ersetzen
+Nein – als Kopien neben den vorhandenen wiederherstellen
+Abbrechen – nichts wiederherstellen</value></data>
+  <data name="Ed_RestoreSkipped" xml:space="preserve"><value>Einige Einträge der Sicherung konnten nicht gelesen werden und wurden übersprungen:</value></data>
+  <data name="Ed_StatusRestored" xml:space="preserve"><value>Konfigurationen wiederhergestellt: {0} (aus {1})</value></data>
+  <data name="Backup_NotABackup" xml:space="preserve"><value>Diese Datei ist keine Sandcastle-Sicherung.</value></data>
+  <data name="Backup_TooNew" xml:space="preserve"><value>Diese Sicherung wurde mit einer neueren Sandcastle-Version erstellt. Bitte aktualisieren Sie Sandcastle, um sie wiederherzustellen.</value></data>
+  <data name="Backup_TooManyProfiles" xml:space="preserve"><value>Die Sicherung enthält mehr als {0} Konfigurationen; der Rest wurde übersprungen.</value></data>
+  <data name="Backup_EntryTooLarge" xml:space="preserve"><value>Der Eintrag ist zu groß für eine Konfiguration.</value></data>
+  <data name="Ed_SaveFailed" xml:space="preserve"><value>Speichern fehlgeschlagen:
+{0}</value></data>
+  <data name="Ed_ExportFailed" xml:space="preserve"><value>Export fehlgeschlagen:
+{0}</value></data>
+  <data name="Ed_ImportedFrom" xml:space="preserve"><value>Importiert aus {0}</value></data>
+  <data name="About_Title" xml:space="preserve"><value>Über Sandcastle</value></data>
+  <data name="About_ButtonTip" xml:space="preserve"><value>Über Sandcastle: Version, Lizenz und Systeminformationen (F1)</value></data>
+  <data name="About_Tagline" xml:space="preserve"><value>Die Oberfläche, die Windows Sandbox fehlt.</value></data>
+  <data name="About_Version" xml:space="preserve"><value>Version {0}</value></data>
+  <data name="About_VersionLabel" xml:space="preserve"><value>Version</value></data>
+  <data name="About_Runtime" xml:space="preserve"><value>Laufzeit</value></data>
+  <data name="About_Windows" xml:space="preserve"><value>Windows</value></data>
+  <data name="About_Sandbox" xml:space="preserve"><value>Windows Sandbox</value></data>
+  <data name="About_SandboxOn" xml:space="preserve"><value>aktiviert</value></data>
+  <data name="About_SandboxOff" xml:space="preserve"><value>nicht aktiviert</value></data>
+  <data name="About_License" xml:space="preserve"><value>Sandcastle ist freie Software unter der GNU General Public License, Version 3 oder neuer: Sie dürfen sie nutzen, weitergeben und verändern. Es gibt keinerlei Gewährleistung.</value></data>
+  <data name="About_ShowLicense" xml:space="preserve"><value>Lizenz</value></data>
+  <data name="About_Website" xml:space="preserve"><value>Projektseite</value></data>
+  <data name="About_CopyInfo" xml:space="preserve"><value>Infos kopieren</value></data>
+  <data name="About_CopyInfoTip" xml:space="preserve"><value>Version und Systeminformationen kopieren, z. B. für eine Fehlermeldung</value></data>
+  <data name="About_Copied" xml:space="preserve"><value>Kopiert.</value></data>
+</root>

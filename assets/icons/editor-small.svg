@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- Simplified Editor icon for 16–24 px: no grains/windows, bigger castle and pencil, stronger contrast. -->
+  <defs>
+    <linearGradient id="tile" x1="0" y1="0" x2="0" y2="256" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#F9BE55"/><stop offset="1" stop-color="#DE7426"/></linearGradient>
+  </defs>
+  <rect x="8" y="8" width="240" height="240" rx="52" fill="url(#tile)"/>
+  <path d="M8 176 Q128 150 248 176 V196 A52 52 0 0 1 196 248 H60 A52 52 0 0 1 8 196 Z" fill="#C98A36"/>
+  <g transform="translate(112 190) scale(0.68) translate(-128 -214)" fill="#FFE7AE">
+    <path d="M36 214 V84 H50 V100 H62 V84 H76 V100 H92 V132 H106 V70 H120 V86 H136 V70 H150 V132 H164 V100 H180 V84 H194 V100 H206 V84 H220 V214 Z"/>
+  </g>
+  <path d="M104 190 V176 A8 8 0 0 1 120 176 V190 Z" fill="#8A5418"/>
+  <g fill="#fff" transform="rotate(-45 190 66)"><rect x="168" y="54" width="44" height="24" rx="3"/><path d="M168 54 L144 66 L168 78 Z"/></g>
+</svg>

@@ -1,0 +1,20 @@
+<Project>
+  <PropertyGroup>
+    <TargetFramework>net11.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <NoWarn>$(NoWarn);WPF0001</NoWarn>
+    <Version>1.3.2</Version>
+    <Product>Sandcastle</Product>
+    <Authors>LostPing</Authors>
+    <Company>lostping.de</Company>
+    <Copyright>Copyright (c) 2026 LostPing</Copyright>
+    <PackageLicenseExpression>GPL-3.0-or-later</PackageLicenseExpression>
+    <SatelliteResourceLanguages>en;de;fr;es;pt</SatelliteResourceLanguages>
+  </PropertyGroup>
+  <!-- Editor und Starter landen im selben Ausgabeordner, damit sie sich gegenseitig finden. -->
+  <PropertyGroup Condition="'$(MSBuildProjectName)' == 'Sandcastle.Editor' Or '$(MSBuildProjectName)' == 'Sandcastle.Launcher'">
+    <OutDir>$(MSBuildThisFileDirectory)artifacts\bin\$(Configuration)\</OutDir>
+  </PropertyGroup>
+</Project>

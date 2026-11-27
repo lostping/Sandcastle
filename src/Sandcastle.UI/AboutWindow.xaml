@@ -1,0 +1,55 @@
+<Window x:Class="Sandcastle.UI.AboutWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:ui="clr-namespace:Sandcastle.UI"
+        Title="{ui:T About_Title}"
+        Width="520" SizeToContent="Height" ResizeMode="NoResize"
+        WindowStartupLocation="CenterOwner" ShowInTaskbar="False">
+
+    <StackPanel Margin="24">
+        <!-- Header -->
+        <DockPanel Margin="0,0,0,16">
+            <Image x:Name="AppIcon" Width="64" Height="64" Margin="0,0,16,0" VerticalAlignment="Top"
+                   RenderOptions.BitmapScalingMode="HighQuality" />
+            <StackPanel VerticalAlignment="Center">
+                <TextBlock Style="{StaticResource PageTitle}" Text="Sandcastle" />
+                <TextBlock x:Name="VersionText" FontWeight="SemiBold" />
+                <TextBlock Style="{StaticResource Hint}" Text="{ui:T About_Tagline}" />
+            </StackPanel>
+        </DockPanel>
+
+        <!-- Environment -->
+        <Border Style="{StaticResource Card}">
+            <Grid x:Name="InfoGrid">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="Auto" />
+                    <ColumnDefinition Width="*" />
+                </Grid.ColumnDefinitions>
+            </Grid>
+        </Border>
+
+        <!-- License -->
+        <TextBlock Style="{StaticResource Body}" Text="Copyright © 2026 LostPing" FontWeight="SemiBold" Margin="0,4,0,4" />
+        <TextBlock Style="{StaticResource Hint}" Text="{ui:T About_License}" Margin="0,0,0,12" />
+        <StackPanel Orientation="Horizontal" Margin="0,0,0,20">
+            <Button Click="OnShowLicense" Margin="0,0,6,0">
+                <ui:IconText Glyph="&#xE8A5;" Text="{ui:T About_ShowLicense}" />
+            </Button>
+            <Button Click="OnOpenWebsite" ToolTip="{x:Static ui:AboutWindow.ProjectUrl}">
+                <ui:IconText Glyph="&#xE774;" Text="{ui:T About_Website}" />
+            </Button>
+        </StackPanel>
+
+        <!-- Buttons -->
+        <DockPanel>
+            <Button DockPanel.Dock="Right" Content="{ui:T Common_Close}" IsDefault="True" IsCancel="True" MinWidth="100"
+                    Style="{DynamicResource AccentButtonStyle}" Click="OnClose" />
+            <StackPanel Orientation="Horizontal">
+                <Button Click="OnCopyInfo" ToolTip="{ui:T About_CopyInfoTip}">
+                    <ui:IconText Glyph="&#xE8C8;" Text="{ui:T About_CopyInfo}" />
+                </Button>
+                <TextBlock x:Name="CopiedText" Style="{StaticResource Hint}" VerticalAlignment="Center" Margin="10,0,0,0" />
+            </StackPanel>
+        </DockPanel>
+    </StackPanel>
+</Window>

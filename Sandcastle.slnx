@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Sandcastle.Core/Sandcastle.Core.csproj" />
+    <Project Path="src/Sandcastle.UI/Sandcastle.UI.csproj" />
+    <Project Path="src/Sandcastle.Editor/Sandcastle.Editor.csproj" />
+    <Project Path="src/Sandcastle.Launcher/Sandcastle.Launcher.csproj" />
+  </Folder>
+</Solution>

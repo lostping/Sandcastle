@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.10.0.schema.json
+# Template - filled in by winget/New-WingetManifests.ps1. Placeholders: {{...}}
+
+PackageIdentifier: LostPing.Sandcastle
+PackageVersion: {{Version}}
+PackageLocale: en-US
+Publisher: LostPing
+PublisherUrl: {{PublisherUrl}}
+PublisherSupportUrl: {{RepositoryUrl}}/issues
+Author: LostPing
+PackageName: Sandcastle
+Moniker: sandcastle
+PackageUrl: {{RepositoryUrl}}
+License: GPL-3.0-or-later
+LicenseUrl: {{RepositoryUrl}}/blob/main/LICENSE
+Copyright: Copyright (c) 2026 LostPing
+CopyrightUrl: {{RepositoryUrl}}/blob/main/LICENSE
+ShortDescription: A friendly user interface for Windows Sandbox.
+Description: |-
+  Sandcastle makes Windows Sandbox easy: set up sandboxes in an editor instead of writing .wsb files by hand, and
+  start them with one click. Programs like 7-Zip or Firefox can be installed in the sandbox automatically.
+  Requires Windows 10/11 Pro, Enterprise or Education with Windows Sandbox enabled.
+Tags:
+- sandbox
+- windows-sandbox
+- wsb
+- security
+- isolation
+- virtualization
+ReleaseNotesUrl: {{ReleaseNotesUrl}}
+ManifestType: defaultLocale
+ManifestVersion: 1.10.0

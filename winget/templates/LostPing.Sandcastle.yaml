@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.version.1.10.0.schema.json
+# Template - filled in by winget/New-WingetManifests.ps1. Placeholders: {{...}}
+
+PackageIdentifier: LostPing.Sandcastle
+PackageVersion: {{Version}}
+DefaultLocale: en-US
+ManifestType: version
+ManifestVersion: 1.10.0

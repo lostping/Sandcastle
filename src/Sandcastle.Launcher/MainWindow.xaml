@@ -1,0 +1,184 @@
+<Window x:Class="Sandcastle.Launcher.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:vm="clr-namespace:Sandcastle.Launcher.ViewModels"
+        xmlns:ui="clr-namespace:Sandcastle.UI;assembly=Sandcastle.UI"
+        Title="{ui:T Ln_WindowTitle}"
+        Icon="/Assets/launcher.ico"
+        Width="1000" Height="700" MinWidth="560" MinHeight="420"
+        WindowStartupLocation="CenterScreen">
+
+    <Window.InputBindings>
+        <KeyBinding Key="F5" Command="{Binding RefreshCommand}" />
+        <KeyBinding Key="F1" Command="{Binding AboutCommand}" />
+    </Window.InputBindings>
+
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="Auto" />
+        </Grid.RowDefinitions>
+
+        <!-- Header -->
+        <Grid Margin="24,20,24,12">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*" />
+                <ColumnDefinition Width="Auto" />
+            </Grid.ColumnDefinitions>
+            <StackPanel>
+                <StackPanel Orientation="Horizontal">
+                    <TextBlock Style="{StaticResource Icon}" FontSize="28" Text="&#xE80F;" Margin="0,0,12,0"
+                               Foreground="{DynamicResource AccentFillColorDefaultBrush}" />
+                    <TextBlock Style="{StaticResource PageTitle}" Text="{ui:T Ln_WindowTitle}" />
+                </StackPanel>
+                <TextBlock Style="{StaticResource Hint}" Margin="0,4,0,0"
+                           Text="{ui:T Ln_Intro}" />
+            </StackPanel>
+            <StackPanel Grid.Column="1" Orientation="Horizontal" VerticalAlignment="Top">
+                <Button Command="{Binding NewCommand}" Margin="0,0,6,0" ToolTip="{ui:T Ln_NewTip}">
+                    <ui:IconText Glyph="&#xE710;" Text="{ui:T Ln_New}" />
+                </Button>
+                <Button Command="{Binding EditCommand}" Margin="0,0,6,0" ToolTip="{ui:T Ln_EditorTip}">
+                    <ui:IconText Glyph="&#xE70F;" Text="{ui:T Ln_Editor}" />
+                </Button>
+                <ComboBox ItemsSource="{Binding Language.Options}" SelectedItem="{Binding Language.Selected}"
+                          DisplayMemberPath="DisplayName" MinWidth="150" Margin="0,0,6,0"
+                          ToolTip="{ui:T Language_Label}" AutomationProperties.Name="{ui:T Language_Label}" />
+                <Button Command="{Binding OpenFileCommand}" Margin="0,0,6,0" ToolTip="{ui:T Ln_OpenWsbTip}">
+                    <ui:IconText Glyph="&#xE8E5;" Text="{ui:T Ln_OpenWsb}" />
+                </Button>
+                <Button Command="{Binding AboutCommand}" ToolTip="{ui:T About_ButtonTip}" AutomationProperties.Name="{ui:T About_Title}">
+                    <ui:IconText Glyph="&#xE946;" Text="" />
+                </Button>
+            </StackPanel>
+        </Grid>
+
+        <!-- Search + warnings -->
+        <StackPanel Grid.Row="1" Margin="24,0,24,8">
+            <Border Style="{StaticResource WarningBar}"
+                    Visibility="{Binding SandboxInstalled, Converter={StaticResource Visibility}, ConverterParameter=invert}">
+                <DockPanel>
+                    <Button DockPanel.Dock="Right" Content="{ui:T Ln_OpenFeatures}" Command="{Binding EnableSandboxCommand}" Margin="12,0,0,0" />
+                    <TextBlock Style="{StaticResource Icon}" Text="&#xE7BA;" Margin="0,0,10,0" />
+                    <TextBlock Style="{StaticResource Body}"
+                               Text="{ui:T Ln_NotEnabled}" />
+                </DockPanel>
+            </Border>
+            <DockPanel>
+                <TextBlock Style="{StaticResource Icon}" Text="&#xE721;" Margin="0,0,10,0" />
+                <TextBox Text="{Binding Filter, UpdateSourceTrigger=PropertyChanged}" MaxWidth="420" HorizontalAlignment="Left"
+                         MinWidth="280" AutomationProperties.Name="{ui:T Ln_SearchBox}" ToolTip="{ui:T Ln_FilterTip}" />
+            </DockPanel>
+        </StackPanel>
+
+        <!-- Tiles -->
+        <ScrollViewer Grid.Row="2" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled" Padding="18,4,18,12">
+            <Grid>
+                <ItemsControl x:Name="Tiles" ItemsSource="{Binding View}">
+                    <ItemsControl.ItemsPanel>
+                        <ItemsPanelTemplate>
+                            <WrapPanel />
+                        </ItemsPanelTemplate>
+                    </ItemsControl.ItemsPanel>
+                    <ItemsControl.ItemTemplate>
+                        <DataTemplate DataType="{x:Type vm:LauncherItem}">
+                            <Border Style="{StaticResource Card}" Width="300" Margin="6" Padding="16,14">
+                                <DockPanel>
+                                    <StackPanel DockPanel.Dock="Bottom" Margin="0,12,0,0">
+                                        <Border Style="{StaticResource WarningBar}" Padding="10,6" Margin="0,0,0,10"
+                                                Visibility="{Binding Problem, Converter={StaticResource Visibility}}">
+                                            <DockPanel>
+                                                <TextBlock Style="{StaticResource Icon}" Text="&#xE7BA;" Margin="0,0,8,0" VerticalAlignment="Top" />
+                                                <TextBlock Style="{StaticResource Body}" FontSize="12" Text="{Binding Problem}" />
+                                            </DockPanel>
+                                        </Border>
+                                        <DockPanel>
+                                            <Button DockPanel.Dock="Right" Margin="6,0,0,0" ToolTip="{ui:T Ln_ShortcutTip}"
+                                                    Command="{Binding DataContext.ShortcutCommand, ElementName=Tiles}" CommandParameter="{Binding}">
+                                                <ui:IconText Glyph="&#xE71B;" Text="" />
+                                            </Button>
+                                            <Button DockPanel.Dock="Right" Margin="6,0,0,0" ToolTip="{ui:T Ln_EditTip}"
+                                                    Command="{Binding DataContext.EditCommand, ElementName=Tiles}" CommandParameter="{Binding}">
+                                                <ui:IconText Glyph="&#xE70F;" Text="" />
+                                            </Button>
+                                            <Button Style="{DynamicResource AccentButtonStyle}" HorizontalAlignment="Stretch"
+                                                    Command="{Binding DataContext.LaunchCommand, ElementName=Tiles}" CommandParameter="{Binding}"
+                                                    ToolTip="{ui:T Ln_StartTip}">
+                                                <ui:IconText Glyph="&#xE768;" Text="{ui:T Ln_Start}" />
+                                            </Button>
+                                        </DockPanel>
+                                    </StackPanel>
+
+                                    <StackPanel>
+                                        <TextBlock Style="{StaticResource CardTitle}" FontSize="17" Text="{Binding Name}" TextTrimming="CharacterEllipsis" TextWrapping="NoWrap" />
+                                        <TextBlock Style="{StaticResource Hint}" Text="{Binding Description}" Margin="0,2,0,10"
+                                                   MaxHeight="60" TextTrimming="CharacterEllipsis" />
+                                        <ItemsControl ItemsSource="{Binding Badges}">
+                                            <ItemsControl.ItemsPanel>
+                                                <ItemsPanelTemplate>
+                                                    <WrapPanel />
+                                                </ItemsPanelTemplate>
+                                            </ItemsControl.ItemsPanel>
+                                            <ItemsControl.ItemTemplate>
+                                                <DataTemplate DataType="{x:Type vm:Badge}">
+                                                    <Border Style="{StaticResource Badge}" ToolTip="{Binding ToolTip}">
+                                                        <StackPanel Orientation="Horizontal">
+                                                            <TextBlock Style="{StaticResource Icon}" FontSize="12" Text="{Binding Glyph}" Margin="0,0,5,0" />
+                                                            <TextBlock FontSize="12" Text="{Binding Text}" />
+                                                        </StackPanel>
+                                                    </Border>
+                                                </DataTemplate>
+                                            </ItemsControl.ItemTemplate>
+                                        </ItemsControl>
+                                        <TextBlock Style="{StaticResource Hint}" FontSize="11" Text="{Binding Modified}" Margin="0,4,0,0" />
+                                    </StackPanel>
+                                </DockPanel>
+                            </Border>
+                        </DataTemplate>
+                    </ItemsControl.ItemTemplate>
+                </ItemsControl>
+
+                <!-- Empty state -->
+                <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center" Margin="0,60,0,0" MaxWidth="460"
+                            Visibility="{Binding HasItems, Converter={StaticResource Visibility}, ConverterParameter=invert}">
+                    <TextBlock Style="{StaticResource Icon}" FontSize="48" Text="&#xE80F;" HorizontalAlignment="Center" Margin="0,0,0,12"
+                               Foreground="{DynamicResource TextFillColorTertiaryBrush}" />
+                    <TextBlock Style="{StaticResource SectionTitle}" Text="{ui:T Ln_Empty}" HorizontalAlignment="Center" />
+                    <TextBlock Style="{StaticResource Hint}" TextAlignment="Center" Margin="0,0,0,16"
+                               Text="{ui:T Ln_EmptyText}" />
+                    <Button HorizontalAlignment="Center" Style="{DynamicResource AccentButtonStyle}" Command="{Binding NewCommand}">
+                        <ui:IconText Glyph="&#xE710;" Text="{ui:T Ed_CreateFirst}" />
+                    </Button>
+                </StackPanel>
+            </Grid>
+        </ScrollViewer>
+
+        <!-- Status bar -->
+        <Border Grid.Row="3" BorderBrush="{DynamicResource DividerStrokeColorDefaultBrush}" BorderThickness="0,1,0,0"
+                Padding="16,6" Background="{DynamicResource LayerFillColorDefaultBrush}">
+            <DockPanel>
+                <StackPanel DockPanel.Dock="Left" Orientation="Horizontal" Margin="0,0,16,0">
+                    <Ellipse Width="8" Height="8" Margin="0,0,8,0" VerticalAlignment="Center">
+                        <Ellipse.Style>
+                            <Style TargetType="Ellipse">
+                                <Setter Property="Fill" Value="{DynamicResource SystemFillColorSuccessBrush}" />
+                                <Style.Triggers>
+                                    <DataTrigger Binding="{Binding IsRunning}" Value="True">
+                                        <Setter Property="Fill" Value="{DynamicResource AccentFillColorDefaultBrush}" />
+                                    </DataTrigger>
+                                    <DataTrigger Binding="{Binding SandboxInstalled}" Value="False">
+                                        <Setter Property="Fill" Value="{DynamicResource SystemFillColorCriticalBrush}" />
+                                    </DataTrigger>
+                                </Style.Triggers>
+                            </Style>
+                        </Ellipse.Style>
+                    </Ellipse>
+                    <TextBlock Style="{StaticResource Hint}" Text="{Binding StatusText}" />
+                </StackPanel>
+                <TextBlock Style="{StaticResource Hint}" Text="{Binding Message}" TextTrimming="CharacterEllipsis" TextWrapping="NoWrap" />
+            </DockPanel>
+        </Border>
+    </Grid>
+</Window>

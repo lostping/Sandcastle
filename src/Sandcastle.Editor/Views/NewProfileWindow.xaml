@@ -1,0 +1,48 @@
+<Window x:Class="Sandcastle.Editor.Views.NewProfileWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:ui="clr-namespace:Sandcastle.UI;assembly=Sandcastle.UI"
+        Title="{ui:T New_WindowTitle}"
+        Width="620" Height="560" MinWidth="480" MinHeight="420"
+        WindowStartupLocation="CenterOwner" ShowInTaskbar="False" ResizeMode="CanResizeWithGrip">
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="Auto" />
+        </Grid.RowDefinitions>
+
+        <StackPanel Margin="0,0,0,12">
+            <TextBlock Style="{StaticResource SectionTitle}" Text="{ui:T New_Question}" />
+            <TextBlock Style="{StaticResource Hint}"
+                       Text="{ui:T New_Hint}" />
+        </StackPanel>
+
+        <ListBox x:Name="TemplateList" Grid.Row="1" ItemsSource="{Binding}" SelectedIndex="0"
+                 ScrollViewer.HorizontalScrollBarVisibility="Disabled"
+                 MouseDoubleClick="OnDoubleClick">
+            <ListBox.ItemTemplate>
+                <DataTemplate>
+                    <Grid Margin="4,8">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="Auto" />
+                            <ColumnDefinition />
+                        </Grid.ColumnDefinitions>
+                        <TextBlock Style="{StaticResource Icon}" FontSize="26" Text="{Binding Glyph}"
+                                   VerticalAlignment="Top" Margin="0,2,16,0" />
+                        <StackPanel Grid.Column="1">
+                            <TextBlock Style="{StaticResource CardTitle}" Text="{Binding Name}" />
+                            <TextBlock Style="{StaticResource Hint}" Text="{Binding Description}" />
+                        </StackPanel>
+                    </Grid>
+                </DataTemplate>
+            </ListBox.ItemTemplate>
+        </ListBox>
+
+        <StackPanel Grid.Row="2" Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,16,0,0">
+            <Button Content="{ui:T New_Create}" IsDefault="True" MinWidth="110" Margin="0,0,8,0"
+                    Style="{DynamicResource AccentButtonStyle}" Click="OnOk" />
+            <Button Content="{ui:T Common_Cancel}" IsCancel="True" MinWidth="110" />
+        </StackPanel>
+    </Grid>
+</Window>

@@ -1,0 +1,480 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Language_Title" xml:space="preserve"><value>Langue</value></data>
+  <data name="Language_Label" xml:space="preserve"><value>Langue</value></data>
+  <data name="Language_RestartQuestion" xml:space="preserve"><value>La nouvelle langue sera utilisée au prochain démarrage du programme.
+
+Redémarrer maintenant ?</value></data>
+  <data name="Profile_DefaultName" xml:space="preserve"><value>Nouveau bac à sable</value></data>
+  <data name="Wsb_InvalidXml" xml:space="preserve"><value>Le fichier n&apos;est pas un XML valide : {0}</value></data>
+  <data name="Wsb_Empty" xml:space="preserve"><value>Le fichier est vide.</value></data>
+  <data name="Wsb_UnexpectedRoot" xml:space="preserve"><value>Élément racine inattendu &lt;{0}&gt;. &lt;Configuration&gt; attendu.</value></data>
+  <data name="Wsb_InvalidMemory" xml:space="preserve"><value>La valeur de mémoire non valide « {0} » a été ignorée.</value></data>
+  <data name="Wsb_FolderWithoutHost" xml:space="preserve"><value>Un dossier partagé sans &lt;HostFolder&gt; a été ignoré.</value></data>
+  <data name="Wsb_UnknownElement" xml:space="preserve"><value>Le paramètre inconnu &lt;{0}&gt; a été ignoré.</value></data>
+  <data name="Wsb_InvalidValue" xml:space="preserve"><value>Valeur non valide « {0} » pour &lt;{1}&gt;, « Default » est utilisé.</value></data>
+  <data name="Feature_Networking_Title" xml:space="preserve"><value>Réseau et Internet</value></data>
+  <data name="Feature_Networking_Summary" xml:space="preserve"><value>Détermine si le bac à sable peut accéder à Internet et à votre réseau local.</value></data>
+  <data name="Feature_Networking_On" xml:space="preserve"><value>Le bac à sable peut ouvrir des sites web, télécharger des fichiers et atteindre les appareils de votre réseau domestique (routeur, NAS, imprimantes…).</value></data>
+  <data name="Feature_Networking_Off" xml:space="preserve"><value>Le bac à sable est entièrement hors ligne. Idéal pour ouvrir des fichiers suspects sans qu&apos;ils puissent « appeler la maison » ou se propager sur votre réseau.</value></data>
+  <data name="Feature_Networking_Tip" xml:space="preserve"><value>Pour tester des programmes ou fichiers inconnus : désactiver. Pour naviguer en toute sécurité : laisser activé.</value></data>
+  <data name="Feature_Networking_Risk" xml:space="preserve"><value>Avec le réseau activé, un logiciel malveillant dans le bac à sable peut atteindre votre réseau local.</value></data>
+  <data name="Feature_ClipboardRedirection_Title" xml:space="preserve"><value>Partager le presse-papiers</value></data>
+  <data name="Feature_ClipboardRedirection_Summary" xml:space="preserve"><value>Permet le copier-coller entre votre PC et le bac à sable.</value></data>
+  <data name="Feature_ClipboardRedirection_On" xml:space="preserve"><value>Du texte et des fichiers peuvent être échangés entre votre PC et le bac à sable avec Ctrl+C / Ctrl+V.</value></data>
+  <data name="Feature_ClipboardRedirection_Off" xml:space="preserve"><value>Les presse-papiers sont séparés. Rien ne peut être copié (par erreur) vers ou depuis le bac à sable.</value></data>
+  <data name="Feature_ClipboardRedirection_Tip" xml:space="preserve"><value>Pratique au quotidien. À désactiver lors de l&apos;analyse de fichiers suspects.</value></data>
+  <data name="Feature_PrinterRedirection_Title" xml:space="preserve"><value>Imprimantes</value></data>
+  <data name="Feature_PrinterRedirection_Summary" xml:space="preserve"><value>Rend les imprimantes de votre PC disponibles dans le bac à sable.</value></data>
+  <data name="Feature_PrinterRedirection_On" xml:space="preserve"><value>Les programmes du bac à sable peuvent imprimer sur vos imprimantes.</value></data>
+  <data name="Feature_PrinterRedirection_Off" xml:space="preserve"><value>Aucune imprimante n&apos;est disponible dans le bac à sable.</value></data>
+  <data name="Feature_PrinterRedirection_Tip" xml:space="preserve"><value>N&apos;activez que si vous devez imprimer depuis le bac à sable.</value></data>
+  <data name="Feature_AudioInput_Title" xml:space="preserve"><value>Microphone</value></data>
+  <data name="Feature_AudioInput_Summary" xml:space="preserve"><value>Transmet le microphone de votre PC au bac à sable.</value></data>
+  <data name="Feature_AudioInput_On" xml:space="preserve"><value>Les programmes du bac à sable peuvent utiliser votre microphone (par ex. pour des visioconférences).</value></data>
+  <data name="Feature_AudioInput_Off" xml:space="preserve"><value>Le bac à sable ne peut pas accéder à votre microphone. La sortie audio (haut-parleurs) fonctionne toujours.</value></data>
+  <data name="Feature_AudioInput_Tip" xml:space="preserve"><value>Désactivez-le si vous n&apos;avez pas besoin du microphone : cela protège votre vie privée.</value></data>
+  <data name="Feature_AudioInput_Risk" xml:space="preserve"><value>Avec le microphone activé, un logiciel malveillant pourrait vous écouter.</value></data>
+  <data name="Feature_VideoInput_Title" xml:space="preserve"><value>Webcam</value></data>
+  <data name="Feature_VideoInput_Summary" xml:space="preserve"><value>Transmet la caméra de votre PC au bac à sable.</value></data>
+  <data name="Feature_VideoInput_On" xml:space="preserve"><value>Les programmes du bac à sable peuvent utiliser votre webcam.</value></data>
+  <data name="Feature_VideoInput_Off" xml:space="preserve"><value>Le bac à sable ne peut pas accéder à votre caméra.</value></data>
+  <data name="Feature_VideoInput_Tip" xml:space="preserve"><value>N&apos;activez que si vous avez vraiment besoin de la caméra dans le bac à sable.</value></data>
+  <data name="Feature_VideoInput_Risk" xml:space="preserve"><value>Avec la caméra activée, un logiciel malveillant pourrait vous filmer.</value></data>
+  <data name="Feature_VGpu_Title" xml:space="preserve"><value>Accélération graphique (vGPU)</value></data>
+  <data name="Feature_VGpu_Summary" xml:space="preserve"><value>Permet au bac à sable de partager la carte graphique de votre PC.</value></data>
+  <data name="Feature_VGpu_On" xml:space="preserve"><value>Les fenêtres, vidéos et applications 3D sont fluides, car la vraie carte graphique est utilisée.</value></data>
+  <data name="Feature_VGpu_Off" xml:space="preserve"><value>L&apos;affichage est calculé par logiciel (WARP). C&apos;est plus lent, mais le bac à sable n&apos;a pas accès à la carte graphique.</value></data>
+  <data name="Feature_VGpu_Tip" xml:space="preserve"><value>Laisser activé pour un usage normal. Désactiver pour une isolation maximale. Important : si le bac à sable reste bloqué au chargement ou affiche « La connexion à l&apos;environnement Windows Sandbox a été perdue », le pilote graphique en est souvent la cause : réglez alors cette option sur « Désactivé ».</value></data>
+  <data name="Feature_VGpu_Risk" xml:space="preserve"><value>Le partage de la carte graphique augmente légèrement la surface d&apos;attaque du bac à sable.</value></data>
+  <data name="Feature_ProtectedClient_Title" xml:space="preserve"><value>Client protégé</value></data>
+  <data name="Feature_ProtectedClient_Summary" xml:space="preserve"><value>Exécute la fenêtre du bac à sable avec une isolation supplémentaire (AppContainer).</value></data>
+  <data name="Feature_ProtectedClient_On" xml:space="preserve"><value>La fenêtre par laquelle vous voyez et contrôlez le bac à sable s&apos;exécute elle-même dans un environnement isolé. Cela complique les attaques visant à sortir du bac à sable. Le copier-coller de fichiers est limité.</value></data>
+  <data name="Feature_ProtectedClient_Off" xml:space="preserve"><value>La fenêtre du bac à sable s&apos;exécute comme un programme normal sur votre PC.</value></data>
+  <data name="Feature_ProtectedClient_Tip" xml:space="preserve"><value>À activer pour manipuler des fichiers potentiellement dangereux.</value></data>
+  <data name="Val_NameMissing" xml:space="preserve"><value>Veuillez donner un nom à la configuration.</value></data>
+  <data name="Val_MemoryLow" xml:space="preserve"><value>Avec {0} Mo de mémoire, le bac à sable est très lent. Windows augmente automatiquement les valeurs trop faibles au minimum au démarrage.</value></data>
+  <data name="Val_MemoryHigh" xml:space="preserve"><value>Le bac à sable doit recevoir {0} Mo, mais votre PC n&apos;a qu&apos;environ {1} Mo. Votre PC pourrait devenir très lent.</value></data>
+  <data name="Val_FolderNotSelected" xml:space="preserve"><value>Dossier {0} : aucun dossier de votre PC n&apos;a été sélectionné.</value></data>
+  <data name="Val_FolderNotAbsolute" xml:space="preserve"><value>Dossier « {0} » : veuillez indiquer un chemin complet (par ex. C:\Donnees).</value></data>
+  <data name="Val_FolderMissing" xml:space="preserve"><value>Le dossier « {0} » n&apos;existe pas – sans lui, Windows Sandbox ne peut pas démarrer.</value></data>
+  <data name="Val_TargetNotAbsolute" xml:space="preserve"><value>Dossier « {0} » : la cible dans le bac à sable doit être un chemin complet (par ex. C:\Donnees).</value></data>
+  <data name="Val_TargetDuplicate" xml:space="preserve"><value>Dossier « {0} » : la cible « {1} » est déjà utilisée par un autre dossier.</value></data>
+  <data name="Val_FolderWritableSensitive" xml:space="preserve"><value>Le dossier « {0} » est partagé en écriture. Les programmes du bac à sable peuvent y modifier ou supprimer des fichiers – sur votre vrai PC. Envisagez « Lecture seule ».</value></data>
+  <data name="Val_NetworkAndWritable" xml:space="preserve"><value>Le réseau est actif et au moins un dossier est accessible en écriture. Pour des programmes inconnus, « Lecture seule » est plus sûr.</value></data>
+  <data name="Val_ProtectedClipboard" xml:space="preserve"><value>Avec « Client protégé », la copie de fichiers via le presse-papiers est limitée.</value></data>
+  <data name="Val_LogonMultiline" xml:space="preserve"><value>La commande de démarrage doit tenir sur une seule ligne. Pour plusieurs commandes, utilisez un script dans un dossier partagé.</value></data>
+  <data name="Val_TargetReserved" xml:space="preserve"><value>La cible « {0} » est réservée à l&apos;installation automatique des programmes. Veuillez choisir une autre cible.</value></data>
+  <data name="Val_PackageNotSilent" xml:space="preserve"><value>« {0} » ne prend en charge aucune installation silencieuse connue. Une fenêtre d&apos;installation que vous devrez confirmer vous-même peut apparaître dans le bac à sable.</value></data>
+  <data name="Val_PackagesMissing" xml:space="preserve"><value>Pas encore téléchargé : {0}. Cela se fait automatiquement avant le premier démarrage (une seule fois).</value></data>
+  <data name="Val_PackagesMissingNoWinget" xml:space="preserve"><value>Pas encore téléchargé : {0}.</value></data>
+  <data name="Tpl_Empty_Name" xml:space="preserve"><value>Vide (valeurs par défaut de Windows)</value></data>
+  <data name="Tpl_Empty_Desc" xml:space="preserve"><value>Tous les paramètres sur les valeurs par défaut de Windows. Un bon point de départ pour tout définir vous-même.</value></data>
+  <data name="Tpl_Browse_Name" xml:space="preserve"><value>Navigation sécurisée</value></data>
+  <data name="Tpl_Browse_Desc" xml:space="preserve"><value>Internet est activé, mais le microphone, la caméra et les imprimantes sont désactivés. Rien de ce que vous faites ici ne subsiste après la fermeture.</value></data>
+  <data name="Tpl_Browse_ProfileDesc" xml:space="preserve"><value>Ouvrir des sites web sans laisser de traces sur le PC.</value></data>
+  <data name="Tpl_Test_Name" xml:space="preserve"><value>Tester des logiciels</value></data>
+  <data name="Tpl_Test_Desc" xml:space="preserve"><value>Votre dossier Téléchargements est partagé en lecture seule et ouvert au démarrage. 7-Zip et Notepad++ sont installés automatiquement. Essayez des fichiers d&apos;installation sans risque.</value></data>
+  <data name="Tpl_Test_ProfileDesc" xml:space="preserve"><value>Essayer sans risque des programmes du dossier Téléchargements.</value></data>
+  <data name="Tpl_Tools_Name" xml:space="preserve"><value>Boîte à outils</value></data>
+  <data name="Tpl_Tools_Desc" xml:space="preserve"><value>Un bac à sable avec des outils utiles : 7-Zip, Notepad++, Everything, WinMerge ainsi que Process Explorer et Process Monitor pour l&apos;analyse.</value></data>
+  <data name="Tpl_Tools_ProfileDesc" xml:space="preserve"><value>Environnement propre avec les outils essentiels.</value></data>
+  <data name="Tpl_Isolated_Name" xml:space="preserve"><value>Isolation maximale</value></data>
+  <data name="Tpl_Isolated_Desc" xml:space="preserve"><value>Pas de réseau, pas de presse-papiers, pas d&apos;appareils, pas de carte graphique, client protégé. Pour les fichiers suspects et les analyses.</value></data>
+  <data name="Tpl_Isolated_ProfileDesc" xml:space="preserve"><value>Entièrement isolé – pour les fichiers suspects.</value></data>
+  <data name="Logon_Explorer_Title" xml:space="preserve"><value>Ouvrir le dossier partagé dans l&apos;Explorateur</value></data>
+  <data name="Logon_Explorer_Desc" xml:space="preserve"><value>Ouvre une fenêtre de l&apos;Explorateur avec le premier dossier partagé après le démarrage.</value></data>
+  <data name="Logon_PowerShell_Title" xml:space="preserve"><value>Exécuter un script PowerShell</value></data>
+  <data name="Logon_PowerShell_Desc" xml:space="preserve"><value>Exécute le script setup.ps1 du premier dossier partagé – par ex. pour installer des programmes automatiquement.</value></data>
+  <data name="Logon_Batch_Title" xml:space="preserve"><value>Exécuter un fichier batch</value></data>
+  <data name="Logon_Batch_Desc" xml:space="preserve"><value>Exécute setup.cmd depuis le premier dossier partagé.</value></data>
+  <data name="Logon_Setup_Title" xml:space="preserve"><value>Installer un programme (lancer le setup)</value></data>
+  <data name="Logon_Setup_Desc" xml:space="preserve"><value>Lance un fichier d&apos;installation depuis le premier dossier partagé. Remplacez « setup.exe » par le vrai nom de fichier.</value></data>
+  <data name="Logon_Cmd_Title" xml:space="preserve"><value>Ouvrir une invite de commandes</value></data>
+  <data name="Logon_Cmd_Desc" xml:space="preserve"><value>Ouvre une fenêtre de console sur le bureau du bac à sable.</value></data>
+  <data name="Launch_InstallHelp" xml:space="preserve"><value>Windows Sandbox n&apos;est pas activé sur ce PC.
+
+Pour l&apos;activer :
+1. Ouvrez le menu Démarrer et tapez « Activer ou désactiver des fonctionnalités Windows ».
+2. Cochez « Windows Sandbox » et confirmez avec OK.
+3. Redémarrez le PC.
+
+Configuration requise : Windows 10/11 Professionnel, Entreprise ou Éducation et virtualisation activée dans le BIOS/UEFI.</value></data>
+  <data name="Launch_HasErrors" xml:space="preserve"><value>La configuration contient des erreurs :</value></data>
+  <data name="Launch_PackagesMissing" xml:space="preserve"><value>Ces programmes n&apos;ont pas encore été téléchargés :</value></data>
+  <data name="Launch_WriteFailed" xml:space="preserve"><value>Le fichier de démarrage n&apos;a pas pu être écrit : {0}</value></data>
+  <data name="Launch_PackageNotDownloaded" xml:space="preserve"><value>« {0} » n&apos;a pas été téléchargé.</value></data>
+  <data name="Launch_Starting" xml:space="preserve"><value>Démarrage de « {0} »…</value></data>
+  <data name="Launch_StartFailed" xml:space="preserve"><value>Windows Sandbox n&apos;a pas pu être démarré : {0}</value></data>
+  <data name="PkgType_Msi" xml:space="preserve"><value>Programme d&apos;installation MSI</value></data>
+  <data name="PkgType_Msix" xml:space="preserve"><value>Package d&apos;application (MSIX)</value></data>
+  <data name="PkgType_Portable" xml:space="preserve"><value>Portable – sans installation</value></data>
+  <data name="Pkg_InUse" xml:space="preserve"><value>L&apos;ancienne version de « {0} » est en cours d&apos;utilisation (un bac à sable est-il ouvert ?). Fermez le bac à sable et réessayez.</value></data>
+  <data name="Pkg_DownloadFailed" xml:space="preserve"><value>« {0} » n&apos;a pas pu être téléchargé (code winget {1}).</value></data>
+  <data name="Pkg_NoManifest" xml:space="preserve"><value>Aucun manifeste de package (.yaml) trouvé.</value></data>
+  <data name="Pkg_NoInstaller" xml:space="preserve"><value>Aucun fichier d&apos;installation trouvé.</value></data>
+  <data name="Pkg_BadManifest" xml:space="preserve"><value>Format inattendu du manifeste de package.</value></data>
+  <data name="Winget_NotAvailable" xml:space="preserve"><value>Le Gestionnaire de package Windows (winget) est introuvable sur ce PC. Installez ou mettez à jour « Programme d&apos;installation d&apos;application » depuis le Microsoft Store.</value></data>
+  <data name="Winget_StartFailed" xml:space="preserve"><value>winget n&apos;a pas pu être démarré.</value></data>
+  <data name="Links_LauncherNotFound" xml:space="preserve"><value>Le lanceur Sandcastle est introuvable.</value></data>
+  <data name="Links_NoScriptHost" xml:space="preserve"><value>Windows Script Host n&apos;est pas disponible.</value></data>
+  <data name="Links_ShortcutDescription" xml:space="preserve"><value>Démarrer Windows Sandbox « {0} »</value></data>
+  <data name="Script_WindowTitle" xml:space="preserve"><value>Sandcastle – installation des programmes</value></data>
+  <data name="Script_Header" xml:space="preserve"><value>Sandcastle installe {0} programme(s). Veuillez patienter jusqu&apos;à la fermeture de cette fenêtre.</value></data>
+  <data name="Script_Installing" xml:space="preserve"><value>[{0}/{1}] Installation de {2}...</value></data>
+  <data name="Script_Done" xml:space="preserve"><value>terminé.</value></data>
+  <data name="Script_Error" xml:space="preserve"><value>ERREUR :</value></data>
+  <data name="Script_ExitCode" xml:space="preserve"><value>Code de retour</value></data>
+  <data name="Script_AllInstalled" xml:space="preserve"><value>Tous les programmes ont été installés.</value></data>
+  <data name="Script_NotInstalled" xml:space="preserve"><value>Non installés :</value></data>
+  <data name="Script_LogOnDesktop" xml:space="preserve"><value>Le journal se trouve sur le bureau : Sandcastle-Installation.log</value></data>
+  <data name="Script_LogonFailed" xml:space="preserve"><value>Échec de la commande de démarrage :</value></data>
+  <data name="Script_LogonCommand" xml:space="preserve"><value>Commande de démarrage</value></data>
+  <data name="Script_PressEnter" xml:space="preserve"><value>Appuyez sur Entrée pour fermer cette fenêtre</value></data>
+  <data name="Script_SacOff" xml:space="preserve"><value>Smart App Control (mode évaluation) désactivé pour l&apos;installation.</value></data>
+  <data name="Script_SacUnchanged" xml:space="preserve"><value>Smart App Control inchangé :</value></data>
+  <data name="Sugg_7zip" xml:space="preserve"><value>Extraire et créer des archives (ZIP, 7z, RAR…)</value></data>
+  <data name="Sugg_Notepadpp" xml:space="preserve"><value>Éditeur de texte confortable, idéal pour les scripts et journaux</value></data>
+  <data name="Sugg_Vlc" xml:space="preserve"><value>Lit presque tous les formats vidéo et audio</value></data>
+  <data name="Sugg_Browser" xml:space="preserve"><value>Navigateur web</value></data>
+  <data name="Sugg_Sumatra" xml:space="preserve"><value>Lecteur PDF léger</value></data>
+  <data name="Sugg_Everything" xml:space="preserve"><value>Trouver des fichiers en un instant</value></data>
+  <data name="Sugg_WinMerge" xml:space="preserve"><value>Comparer des fichiers et des dossiers</value></data>
+  <data name="Sugg_VsCode" xml:space="preserve"><value>Éditeur de code</value></data>
+  <data name="Sugg_Git" xml:space="preserve"><value>Gestion de versions (avec Git Bash)</value></data>
+  <data name="Sugg_Python" xml:space="preserve"><value>Langage de programmation</value></data>
+  <data name="Sugg_PowerShell" xml:space="preserve"><value>PowerShell moderne</value></data>
+  <data name="Sugg_VcRedist" xml:space="preserve"><value>Requis par de nombreux programmes</value></data>
+  <data name="Sugg_DotNet" xml:space="preserve"><value>Pour les programmes basés sur .NET 8</value></data>
+  <data name="Sugg_ProcExp" xml:space="preserve"><value>Examiner en détail les processus en cours (Sysinternals)</value></data>
+  <data name="Sugg_ProcMon" xml:space="preserve"><value>Enregistrer les accès aux fichiers, au registre et aux processus (Sysinternals)</value></data>
+  <data name="Sugg_Autoruns" xml:space="preserve"><value>Afficher les entrées de démarrage automatique (Sysinternals)</value></data>
+  <data name="Sugg_SystemInformer" xml:space="preserve"><value>Analyser les processus, services et le réseau</value></data>
+  <data name="Common_Cancel" xml:space="preserve"><value>Annuler</value></data>
+  <data name="Common_Close" xml:space="preserve"><value>Fermer</value></data>
+  <data name="Dlg_SaveChanges" xml:space="preserve"><value>La configuration « {0} » a été modifiée.
+
+Voulez-vous enregistrer les modifications ?</value></data>
+  <data name="Dlg_SaveChanges_Title" xml:space="preserve"><value>Modifications non enregistrées</value></data>
+  <data name="Dlg_UnexpectedError" xml:space="preserve"><value>Une erreur inattendue s&apos;est produite :
+
+{0}</value></data>
+  <data name="Dl_WindowTitle" xml:space="preserve"><value>Télécharger des programmes – Sandcastle</value></data>
+  <data name="Dl_Title" xml:space="preserve"><value>Télécharger des programmes</value></data>
+  <data name="Dl_Intro" xml:space="preserve"><value>Sandcastle télécharge les fichiers d&apos;installation sur votre PC avec le Gestionnaire de package Windows (winget). Au démarrage du bac à sable, ils sont installés à partir de là, sans nouveau téléchargement. En téléchargeant, vous acceptez les conditions de licence des programmes concernés.</value></data>
+  <data name="Dl_Waiting" xml:space="preserve"><value>En attente…</value></data>
+  <data name="Dl_Downloading" xml:space="preserve"><value>Téléchargement…</value></data>
+  <data name="Dl_Ready" xml:space="preserve"><value>Version {0} · {1}</value></data>
+  <data name="Dl_Cancelled" xml:space="preserve"><value>Annulé</value></data>
+  <data name="Dl_Finished" xml:space="preserve"><value>Terminé.</value></data>
+  <data name="Dl_FailedCount" xml:space="preserve"><value>{0} programme(s) n&apos;ont pas pu être téléchargés.</value></data>
+  <data name="Dl_HeadlineOne" xml:space="preserve"><value>Téléchargement de « {0} »</value></data>
+  <data name="Dl_HeadlineMany" xml:space="preserve"><value>Téléchargement de {0} programmes</value></data>
+  <data name="Dl_ReadyOne" xml:space="preserve"><value>« {0} » est prêt</value></data>
+  <data name="Dl_ReadyMany" xml:space="preserve"><value>{0} programmes sont prêts</value></data>
+  <data name="Dl_NotAll" xml:space="preserve"><value>Tous les programmes n&apos;ont pas pu être téléchargés</value></data>
+  <data name="Dl_AskDownload" xml:space="preserve"><value>Ces programmes doivent être téléchargés une fois avant le premier démarrage :
+
+{0}
+
+Télécharger maintenant ?</value></data>
+  <data name="Ed_WindowTitle" xml:space="preserve"><value>Sandcastle Editor – configurations Windows Sandbox</value></data>
+  <data name="Ed_MoreInfo" xml:space="preserve"><value>En savoir plus</value></data>
+  <data name="Ed_SwitchedOn" xml:space="preserve"><value>Activé</value></data>
+  <data name="Ed_SwitchedOff" xml:space="preserve"><value>Désactivé</value></data>
+  <data name="Ed_Recommendation" xml:space="preserve"><value>Recommandation</value></data>
+  <data name="Ed_WsbName" xml:space="preserve"><value>Nom dans le fichier .wsb :</value></data>
+  <data name="Ed_RemoveShareTip" xml:space="preserve"><value>Supprimer le partage (le dossier lui-même est conservé)</value></data>
+  <data name="Ed_Remove" xml:space="preserve"><value>Supprimer</value></data>
+  <data name="Ed_FolderMissing" xml:space="preserve"><value>Ce dossier n&apos;existe pas. Windows Sandbox ne démarre que si tous les dossiers partagés existent.</value></data>
+  <data name="Ed_HostFolder" xml:space="preserve"><value>Dossier sur votre PC</value></data>
+  <data name="Ed_SelectFolderTip" xml:space="preserve"><value>Choisir un dossier</value></data>
+  <data name="Ed_Browse" xml:space="preserve"><value>Parcourir…</value></data>
+  <data name="Ed_EnvVarsAllowed" xml:space="preserve"><value>Les variables d&apos;environnement comme %USERPROFILE%\Downloads sont autorisées.</value></data>
+  <data name="Ed_SandboxTarget" xml:space="preserve"><value>Cible dans le bac à sable (facultatif)</value></data>
+  <data name="Ed_SandboxTargetShort" xml:space="preserve"><value>Cible dans le bac à sable</value></data>
+  <data name="Ed_ToDesktop" xml:space="preserve"><value>Sur le bureau</value></data>
+  <data name="Ed_ToDesktopTip" xml:space="preserve"><value>Laisser vide : le dossier apparaît sur le bureau du bac à sable.</value></data>
+  <data name="Ed_UnderC" xml:space="preserve"><value>Sous C:\</value></data>
+  <data name="Ed_UnderCTip" xml:space="preserve"><value>Chemin court, pratique pour les commandes de démarrage et les scripts.</value></data>
+  <data name="Ed_AppearsAs" xml:space="preserve"><value>Apparaît dans le bac à sable sous :</value></data>
+  <data name="Ed_ReadOnlyRecommended" xml:space="preserve"><value>Lecture seule (recommandé)</value></data>
+  <data name="Ed_Subtitle" xml:space="preserve"><value>Créer et modifier des configurations</value></data>
+  <data name="Ed_NewTip" xml:space="preserve"><value>Nouvelle configuration à partir d&apos;un modèle (Ctrl+N)</value></data>
+  <data name="Ed_New" xml:space="preserve"><value>Nouvelle configuration</value></data>
+  <data name="Ed_ImportTip" xml:space="preserve"><value>Reprendre un fichier .wsb existant</value></data>
+  <data name="Ed_ImportEllipsis" xml:space="preserve"><value>Importer un fichier .wsb…</value></data>
+  <data name="Ed_SavedConfigs" xml:space="preserve"><value>Configurations enregistrées</value></data>
+  <data name="Ed_OpenLauncherTip" xml:space="preserve"><value>Ouvrir le lanceur Sandcastle</value></data>
+  <data name="Ed_OpenLauncher" xml:space="preserve"><value>Ouvrir le lanceur</value></data>
+  <data name="Ed_OpenStorage" xml:space="preserve"><value>Ouvrir l&apos;emplacement de stockage</value></data>
+  <data name="Ed_NoConfigs" xml:space="preserve"><value>Aucune configuration pour l&apos;instant. Cliquez sur « Nouvelle configuration ».</value></data>
+  <data name="Ed_Welcome" xml:space="preserve"><value>Bienvenue dans Sandcastle</value></data>
+  <data name="Ed_WelcomeText" xml:space="preserve"><value>Windows Sandbox est un Windows vierge et isolé qui s&apos;exécute dans une fenêtre sur votre PC. Tout ce que vous y faites – installer des programmes, ouvrir des fichiers, naviguer sur Internet – est entièrement supprimé à la fermeture. Votre PC reste intact.</value></data>
+  <data name="Ed_HowItWorks" xml:space="preserve"><value>Comment fonctionne Sandcastle</value></data>
+  <data name="Ed_Step1" xml:space="preserve"><value>1.  Créez ici, dans l&apos;éditeur, une configuration – par ex. à partir d&apos;un modèle.</value></data>
+  <data name="Ed_Step2" xml:space="preserve"><value>2.  Définissez ce que le bac à sable peut faire : Internet, presse-papiers, microphone, dossiers de votre PC…</value></data>
+  <data name="Ed_Step3" xml:space="preserve"><value>3.  Enregistrez la configuration.</value></data>
+  <data name="Ed_Step4" xml:space="preserve"><value>4.  Démarrez-la à tout moment d&apos;un clic dans le lanceur Sandcastle ou via un raccourci sur le bureau.</value></data>
+  <data name="Ed_SandboxNotEnabled" xml:space="preserve"><value>Windows Sandbox n&apos;est pas encore activé sur ce PC. Vous pouvez tout de même créer des configurations. Pour les démarrer, activez « Windows Sandbox » dans « Activer ou désactiver des fonctionnalités Windows ».</value></data>
+  <data name="Ed_CreateFirst" xml:space="preserve"><value>Créer la première configuration</value></data>
+  <data name="Ed_Import" xml:space="preserve"><value>Importer un fichier .wsb</value></data>
+  <data name="Ed_Unsaved" xml:space="preserve"><value>Non enregistré</value></data>
+  <data name="Ed_SaveTip" xml:space="preserve"><value>Enregistrer (Ctrl+S)</value></data>
+  <data name="Ed_Save" xml:space="preserve"><value>Enregistrer</value></data>
+  <data name="Ed_TestTip" xml:space="preserve"><value>Démarrer immédiatement le bac à sable avec ces paramètres (F5) – même sans enregistrer</value></data>
+  <data name="Ed_Test" xml:space="preserve"><value>Tester</value></data>
+  <data name="Ed_RevertTip" xml:space="preserve"><value>Annuler les modifications non enregistrées</value></data>
+  <data name="Ed_DuplicateTip" xml:space="preserve"><value>Créer une copie de cette configuration</value></data>
+  <data name="Ed_ExportTip" xml:space="preserve"><value>Exporter en fichier .wsb (pour le partager ou le démarrer par double-clic)</value></data>
+  <data name="Ed_DeleteTip" xml:space="preserve"><value>Supprimer la configuration</value></data>
+  <data name="Ed_TabGeneral" xml:space="preserve"><value>Général</value></data>
+  <data name="Ed_GeneralIntro" xml:space="preserve"><value>Une configuration définit le comportement d&apos;un Windows Sandbox : quels dossiers il voit, s&apos;il peut accéder à Internet, quels appareils il peut utiliser et ce qui se passe automatiquement au démarrage. Parcourez les onglets ci-dessus de gauche à droite – chaque paramètre y est expliqué. Ce que vous ne modifiez pas reste sur la valeur par défaut de Windows.</value></data>
+  <data name="Ed_Name" xml:space="preserve"><value>Nom</value></data>
+  <data name="Ed_NameHint" xml:space="preserve"><value>C&apos;est ainsi que la configuration apparaît dans le lanceur, par ex. « Banque en ligne » ou « Tester des programmes ».</value></data>
+  <data name="Ed_Description" xml:space="preserve"><value>Description (facultatif)</value></data>
+  <data name="Ed_DescriptionShort" xml:space="preserve"><value>Description</value></data>
+  <data name="Ed_DescriptionHint" xml:space="preserve"><value>À quoi sert ce bac à sable ? Cela vous aidera, vous et d&apos;autres, à choisir plus tard.</value></data>
+  <data name="Ed_GoodToKnow" xml:space="preserve"><value>Bon à savoir</value></data>
+  <data name="Ed_Know1" xml:space="preserve"><value>• Le bac à sable redémarre à neuf à chaque fois. Tout ce que vous y enregistrez ou installez disparaît à la fermeture – sauf dans les dossiers partagés accessibles en écriture.</value></data>
+  <data name="Ed_Know2" xml:space="preserve"><value>• Dans le bac à sable, l&apos;utilisateur s&apos;appelle « WDAGUtilityAccount ». Son bureau se trouve dans C:\Users\WDAGUtilityAccount\Desktop.</value></data>
+  <data name="Ed_Know3" xml:space="preserve"><value>• Les modifications s&apos;appliquent au prochain démarrage. Un bac à sable déjà en cours n&apos;est pas modifié.</value></data>
+  <data name="Ed_TabFolders" xml:space="preserve"><value>Dossiers partagés</value></data>
+  <data name="Ed_FoldersHeadline" xml:space="preserve"><value>Rendre des dossiers de votre PC visibles dans le bac à sable</value></data>
+  <data name="Ed_FoldersIntro" xml:space="preserve"><value>Normalement, le bac à sable ne voit aucun de vos fichiers. Ici, vous pouvez partager des dossiers précis, par ex. votre dossier Téléchargements, pour ouvrir sans risque un fichier téléchargé dans le bac à sable.</value></data>
+  <data name="Ed_FoldersWarning" xml:space="preserve"><value>Important : si un dossier n&apos;est pas en lecture seule (« Lecture seule »), les programmes du bac à sable peuvent modifier ou supprimer les vrais fichiers de votre PC. Ces modifications subsistent même après la fermeture du bac à sable.</value></data>
+  <data name="Ed_AddFolder" xml:space="preserve"><value>Ajouter un dossier…</value></data>
+  <data name="Ed_TabPrograms" xml:space="preserve"><value>Programmes</value></data>
+  <data name="Ed_ProgramsHeadline" xml:space="preserve"><value>Installer automatiquement des programmes à chaque démarrage</value></data>
+  <data name="Ed_ProgramsIntro" xml:space="preserve"><value>Le bac à sable démarre toujours avec un Windows vide – des programmes comme 7-Zip ou Notepad++ sont donc absents. Choisissez ici ce dont vous avez besoin. Sandcastle télécharge une fois les fichiers d&apos;installation sur votre PC avec le Gestionnaire de package Windows (winget) et les installe automatiquement dans le bac à sable à chaque démarrage. Cela fonctionne même si le bac à sable n&apos;a pas Internet.</value></data>
+  <data name="Ed_ProgramsProgress" xml:space="preserve"><value>Pendant l&apos;installation, une fenêtre bleue affiche la progression dans le bac à sable. Chaque programme ne prend généralement que quelques secondes.</value></data>
+  <data name="Ed_WingetMissing" xml:space="preserve"><value>Le Gestionnaire de package Windows (winget) est introuvable. Installez ou mettez à jour « Programme d&apos;installation d&apos;application » depuis le Microsoft Store.</value></data>
+  <data name="Ed_DownloadTip" xml:space="preserve"><value>Télécharge les dernières versions de tous les programmes sélectionnés</value></data>
+  <data name="Ed_Download" xml:space="preserve"><value>Télécharger / mettre à jour</value></data>
+  <data name="Ed_OpenPackagesTip" xml:space="preserve"><value>Ouvrir le dossier contenant les fichiers d&apos;installation téléchargés</value></data>
+  <data name="Ed_SelectedPrograms" xml:space="preserve"><value>Programmes sélectionnés</value></data>
+  <data name="Ed_RemoveProgramTip" xml:space="preserve"><value>Ne plus installer</value></data>
+  <data name="Ed_MoveUpTip" xml:space="preserve"><value>Installer plus tôt (monter)</value></data>
+  <data name="Ed_Popular" xml:space="preserve"><value>Programmes populaires</value></data>
+  <data name="Ed_AddToListTip" xml:space="preserve"><value>Ajouter à la liste</value></data>
+  <data name="Ed_SearchMore" xml:space="preserve"><value>Rechercher d&apos;autres programmes</value></data>
+  <data name="Ed_SearchHint" xml:space="preserve"><value>Recherche dans le catalogue winget de plusieurs milliers de programmes. Les programmes du Microsoft Store ne sont pas pris en charge.</value></data>
+  <data name="Ed_Search" xml:space="preserve"><value>Rechercher</value></data>
+  <data name="Ed_SearchBox" xml:space="preserve"><value>Rechercher un programme</value></data>
+  <data name="Ed_Add" xml:space="preserve"><value>Ajouter</value></data>
+  <data name="Ed_PkgKnow1" xml:space="preserve"><value>• Les fichiers se trouvent dans %LOCALAPPDATA%\Sandcastle\Packages et sont partagés en lecture seule avec le bac à sable (C:\Sandcastle\Packages). Ils ne sont téléchargés qu&apos;une fois et utilisés par toutes les configurations.</value></data>
+  <data name="Ed_PkgKnow2" xml:space="preserve"><value>• « Télécharger / mettre à jour » récupère la dernière version et remplace l&apos;ancienne.</value></data>
+  <data name="Ed_PkgKnow3" xml:space="preserve"><value>• Si un programme a besoin d&apos;autres composants (par ex. le Visual C++ Runtime ou .NET), ajoutez-les également – plus haut dans la liste.</value></data>
+  <data name="Ed_PkgKnow4" xml:space="preserve"><value>• Votre propre commande de démarrage (onglet « Commande de démarrage ») s&apos;exécute une fois tous les programmes installés.</value></data>
+  <data name="Ed_TabNetwork" xml:space="preserve"><value>Réseau et données</value></data>
+  <data name="Ed_NetworkIntro" xml:space="preserve"><value>Ces paramètres déterminent par quels moyens des données peuvent entrer dans le bac à sable et en sortir. Moins il y a de voies ouvertes, plus c&apos;est sûr – mais aussi moins pratique.</value></data>
+  <data name="Ed_TabDevices" xml:space="preserve"><value>Appareils</value></data>
+  <data name="Ed_DevicesIntro" xml:space="preserve"><value>Définissez ici quels appareils de votre PC le bac à sable peut utiliser. Ne partagez que ce dont vous avez vraiment besoin : cela protège votre vie privée.</value></data>
+  <data name="Ed_TabPerformance" xml:space="preserve"><value>Performances</value></data>
+  <data name="Ed_Memory" xml:space="preserve"><value>Mémoire (RAM)</value></data>
+  <data name="Ed_MemoryShort" xml:space="preserve"><value>Mémoire</value></data>
+  <data name="Ed_MemoryMb" xml:space="preserve"><value>Mémoire en Mo</value></data>
+  <data name="Ed_MemoryIntro" xml:space="preserve"><value>Quantité maximale de mémoire que le bac à sable peut utiliser. Plus de mémoire rend le bac à sable plus rapide, mais elle manque à votre PC tant qu&apos;il s&apos;exécute.</value></data>
+  <data name="Ed_CustomMemory" xml:space="preserve"><value>Définir une taille personnalisée</value></data>
+  <data name="Ed_MemoryTip" xml:space="preserve"><value>Valeur en mégaoctets (1 Go = 1024 Mo)</value></data>
+  <data name="Ed_MemoryInfo1" xml:space="preserve"><value>Sans valeur personnalisée, le bac à sable reçoit 4 Go. 4 Go suffisent pour des tâches simples comme la navigation ; 6 à 8 Go sont plus confortables pour des programmes plus lourds.</value></data>
+  <data name="Ed_MemoryInfo2" xml:space="preserve"><value>Si la valeur est trop faible pour démarrer Windows, Windows l&apos;augmente automatiquement au minimum nécessaire au démarrage.</value></data>
+  <data name="Ed_TabSecurity" xml:space="preserve"><value>Sécurité</value></data>
+  <data name="Ed_SecurityIntro" xml:space="preserve"><value>Windows Sandbox est déjà bien isolé par lui-même. Le paramètre suivant renforce encore la protection. Pour une sécurité maximale, désactivez aussi le réseau, le presse-papiers et l&apos;accélération graphique, et ne partagez des dossiers qu&apos;en lecture seule.</value></data>
+  <data name="Ed_TabLogon" xml:space="preserve"><value>Commande de démarrage</value></data>
+  <data name="Ed_LogonHeadline" xml:space="preserve"><value>Exécuter automatiquement quelque chose dès que le bac à sable est prêt</value></data>
+  <data name="Ed_LogonIntro" xml:space="preserve"><value>La commande s&apos;exécute dans le bac à sable, juste après la connexion. Vous pouvez par ex. ouvrir un dossier partagé ou lancer un script d&apos;installation. Les chemins doivent être indiqués tels qu&apos;ils s&apos;appellent dans le bac à sable – et non sur votre PC.</value></data>
+  <data name="Ed_LogonAfterPrograms" xml:space="preserve"><value>Comme vous avez sélectionné des programmes dans l&apos;onglet « Programmes », cette commande ne s&apos;exécute qu&apos;une fois tous les programmes installés.</value></data>
+  <data name="Ed_Command" xml:space="preserve"><value>Commande (facultatif)</value></data>
+  <data name="Ed_RemoveCommandTip" xml:space="preserve"><value>Supprimer la commande</value></data>
+  <data name="Ed_CommandHint" xml:space="preserve"><value>Laisser vide si rien ne doit se passer automatiquement. Une seule commande est possible – pour plusieurs étapes, utilisez un script dans un dossier partagé.</value></data>
+  <data name="Ed_SharedPaths" xml:space="preserve"><value>Chemins de vos dossiers partagés dans le bac à sable</value></data>
+  <data name="Ed_SelectToCopy" xml:space="preserve"><value>Sélectionner pour copier</value></data>
+  <data name="Ed_Templates" xml:space="preserve"><value>Modèles</value></data>
+  <data name="Ed_Apply" xml:space="preserve"><value>Appliquer</value></data>
+  <data name="Ed_TabPreview" xml:space="preserve"><value>Aperçu (.wsb)</value></data>
+  <data name="Ed_PreviewIntro" xml:space="preserve"><value>Pour les utilisateurs avancés : voici la configuration sous forme de fichier .wsb, telle que Windows Sandbox la lit. Les paramètres sur « Valeur par défaut de Windows » sont omis. Utilisez « Exporter » dans la barre d&apos;outils pour enregistrer le fichier et le démarrer par double-clic.</value></data>
+  <data name="Ed_Check" xml:space="preserve"><value>Vérification :</value></data>
+  <data name="New_WindowTitle" xml:space="preserve"><value>Nouvelle configuration – Sandcastle</value></data>
+  <data name="New_Question" xml:space="preserve"><value>Par quoi voulez-vous commencer ?</value></data>
+  <data name="New_Hint" xml:space="preserve"><value>Choisissez un modèle. Vous pourrez ensuite ajuster chaque paramètre.</value></data>
+  <data name="New_Create" xml:space="preserve"><value>Créer</value></data>
+  <data name="Ln_WindowTitle" xml:space="preserve"><value>Lanceur Sandcastle</value></data>
+  <data name="Ln_Intro" xml:space="preserve"><value>Choisissez une configuration et cliquez sur « Démarrer ». Tout ce que vous faites dans le bac à sable disparaît à la fermeture.</value></data>
+  <data name="Ln_NewTip" xml:space="preserve"><value>Créer une nouvelle configuration dans l&apos;éditeur</value></data>
+  <data name="Ln_New" xml:space="preserve"><value>Nouveau</value></data>
+  <data name="Ln_EditorTip" xml:space="preserve"><value>Ouvrir l&apos;éditeur Sandcastle</value></data>
+  <data name="Ln_Editor" xml:space="preserve"><value>Éditeur</value></data>
+  <data name="Ln_OpenWsbTip" xml:space="preserve"><value>Démarrer n&apos;importe quel fichier .wsb</value></data>
+  <data name="Ln_OpenWsb" xml:space="preserve"><value>Ouvrir un .wsb…</value></data>
+  <data name="Ln_OpenFeatures" xml:space="preserve"><value>Ouvrir les fonctionnalités Windows</value></data>
+  <data name="Ln_NotEnabled" xml:space="preserve"><value>Windows Sandbox n&apos;est pas activé sur ce PC. Activez la fonctionnalité « Windows Sandbox » et redémarrez le PC.</value></data>
+  <data name="Ln_FilterTip" xml:space="preserve"><value>Filtrer par nom ou description</value></data>
+  <data name="Ln_SearchBox" xml:space="preserve"><value>Rechercher des configurations</value></data>
+  <data name="Ln_ShortcutTip" xml:space="preserve"><value>Créer un raccourci sur le bureau</value></data>
+  <data name="Ln_EditTip" xml:space="preserve"><value>Modifier dans l&apos;éditeur</value></data>
+  <data name="Ln_StartTip" xml:space="preserve"><value>Démarrer Windows Sandbox avec cette configuration</value></data>
+  <data name="Ln_Start" xml:space="preserve"><value>Démarrer</value></data>
+  <data name="Ln_Empty" xml:space="preserve"><value>Aucune configuration pour l&apos;instant</value></data>
+  <data name="Ln_EmptyText" xml:space="preserve"><value>Définissez dans l&apos;éditeur Sandcastle à quoi doit ressembler votre bac à sable. Les configurations enregistrées apparaissent ici automatiquement.</value></data>
+  <data name="Language_System" xml:space="preserve"><value>Langue de Windows</value></data>
+  <data name="Opt_DefaultOn" xml:space="preserve"><value>Valeur par défaut de Windows (activé)</value></data>
+  <data name="Opt_DefaultOff" xml:space="preserve"><value>Valeur par défaut de Windows (désactivé)</value></data>
+  <data name="Opt_Enabled" xml:space="preserve"><value>Activé</value></data>
+  <data name="Opt_Disabled" xml:space="preserve"><value>Désactivé</value></data>
+  <data name="Opt_ResultOn" xml:space="preserve"><value>Résultat : activé</value></data>
+  <data name="Opt_ResultOff" xml:space="preserve"><value>Résultat : désactivé</value></data>
+  <data name="Opt_DefaultIsOn" xml:space="preserve"><value>Si rien n&apos;est défini, cette fonctionnalité est activée.</value></data>
+  <data name="Opt_DefaultIsOff" xml:space="preserve"><value>Si rien n&apos;est défini, cette fonctionnalité est désactivée.</value></data>
+  <data name="Folder_DefaultShareName" xml:space="preserve"><value>Partage</value></data>
+  <data name="Folder_NoneSelected" xml:space="preserve"><value>(aucun dossier sélectionné)</value></data>
+  <data name="Folder_AccessReadOnly" xml:space="preserve"><value>Lecture seule – les programmes du bac à sable peuvent ouvrir les fichiers, mais ne peuvent rien modifier ni supprimer.</value></data>
+  <data name="Folder_AccessReadWrite" xml:space="preserve"><value>Lecture et écriture – les modifications faites dans le bac à sable vont directement dans le vrai dossier de votre PC !</value></data>
+  <data name="Folder_PickTitle" xml:space="preserve"><value>Choisissez un dossier qui doit être visible dans le bac à sable</value></data>
+  <data name="Pkg_StatusMissing" xml:space="preserve"><value>Pas encore téléchargé – se fait automatiquement avant le premier démarrage.</value></data>
+  <data name="Pkg_StatusReady" xml:space="preserve"><value>Prêt : version {0} · {1} · téléchargé le {2}</value></data>
+  <data name="Pkg_WarnNotSilent" xml:space="preserve"><value>Aucune installation silencieuse n&apos;est connue pour ce programme. Une fenêtre d&apos;installation peut apparaître dans le bac à sable.</value></data>
+  <data name="Pkg_InfoPortable" xml:space="preserve"><value>Programme portable : extrait dans C:\Tools et reçoit un raccourci sur le bureau du bac à sable.</value></data>
+  <data name="Common_NoDescription" xml:space="preserve"><value>Aucune description</value></data>
+  <data name="Common_WsbFilter" xml:space="preserve"><value>Configuration Windows Sandbox (*.wsb)|*.wsb</value></data>
+  <data name="Common_AllFilesFilter" xml:space="preserve"><value>Tous les fichiers (*.*)|*.*</value></data>
+  <data name="Common_AlreadyRunning" xml:space="preserve"><value>Un Windows Sandbox est déjà en cours d&apos;exécution. Selon la version de Windows, un seul bac à sable peut s&apos;exécuter à la fois.
+
+Démarrer quand même ?</value></data>
+  <data name="Common_OpenFeaturesQuestion" xml:space="preserve"><value>Ouvrir maintenant la fenêtre « Fonctionnalités de Windows » ?</value></data>
+  <data name="Ed_Unnamed" xml:space="preserve"><value>(sans nom)</value></data>
+  <data name="Ed_NewNotSaved" xml:space="preserve"><value>Nouveau – pas encore enregistré</value></data>
+  <data name="Ed_LauncherNotFound" xml:space="preserve"><value>Le lanceur Sandcastle est introuvable. Il doit se trouver dans le même dossier que l&apos;éditeur.</value></data>
+  <data name="Ed_LoadErrors" xml:space="preserve"><value>Certaines configurations n&apos;ont pas pu être lues :</value></data>
+  <data name="Ed_StatusCreated" xml:space="preserve"><value>Nouvelle configuration créée à partir du modèle « {0} ». N&apos;oubliez pas d&apos;enregistrer.</value></data>
+  <data name="Ed_CopyName" xml:space="preserve"><value>{0} (copie)</value></data>
+  <data name="Ed_StatusCopied" xml:space="preserve"><value>Copie créée.</value></data>
+  <data name="Ed_NameRequired" xml:space="preserve"><value>Veuillez d&apos;abord donner un nom à la configuration (onglet « Général »).</value></data>
+  <data name="Ed_StatusSaved" xml:space="preserve"><value>« {0} » enregistré ({1}). La configuration apparaît maintenant dans le lanceur.</value></data>
+  <data name="Ed_ConfirmRevert" xml:space="preserve"><value>Annuler toutes les modifications non enregistrées ?</value></data>
+  <data name="Ed_StatusReverted" xml:space="preserve"><value>Modifications annulées.</value></data>
+  <data name="Ed_ConfirmDelete" xml:space="preserve"><value>Voulez-vous vraiment supprimer la configuration « {0} » ?
+
+Cette action est irréversible.</value></data>
+  <data name="Ed_DeleteFailed" xml:space="preserve"><value>Échec de la suppression :
+{0}</value></data>
+  <data name="Ed_StatusDeleted" xml:space="preserve"><value>« {0} » supprimé.</value></data>
+  <data name="Ed_ImportDialogTitle" xml:space="preserve"><value>Importer une configuration Windows Sandbox</value></data>
+  <data name="Ed_ImportTitle" xml:space="preserve"><value>Importation</value></data>
+  <data name="Ed_ImportedWithNotes" xml:space="preserve"><value>Le fichier a été importé. Remarques :</value></data>
+  <data name="Ed_StatusImported" xml:space="preserve"><value>« {0} » importé. Vérifiez les paramètres et enregistrez.</value></data>
+  <data name="Ed_ImportFailed" xml:space="preserve"><value>Le fichier n&apos;a pas pu être importé :
+
+{0}</value></data>
+  <data name="Ed_ExportDialogTitle" xml:space="preserve"><value>Exporter en fichier Windows Sandbox</value></data>
+  <data name="Ed_ExportedWithPrograms" xml:space="preserve"><value>Exporté vers {0}. Remarque : l&apos;installation des programmes utilise les dossiers Sandcastle de ce PC – le fichier ne fonctionne donc qu&apos;ici.</value></data>
+  <data name="Ed_Exported" xml:space="preserve"><value>Exporté vers {0}. Le fichier peut être démarré par double-clic.</value></data>
+  <data name="Ed_ProgramsNone" xml:space="preserve"><value>Aucun programme sélectionné pour l&apos;instant. Le bac à sable démarre avec un Windows vide.</value></data>
+  <data name="Ed_ProgramsOne" xml:space="preserve"><value>1 programme est installé à chaque démarrage.</value></data>
+  <data name="Ed_ProgramsMany" xml:space="preserve"><value>{0} programmes sont installés à chaque démarrage (dans cet ordre).</value></data>
+  <data name="Ed_Searching" xml:space="preserve"><value>Recherche de « {0} »…</value></data>
+  <data name="Ed_SearchNoResults" xml:space="preserve"><value>Aucun programme trouvé pour « {0} ». Essayez un autre terme.</value></data>
+  <data name="Ed_SearchResults" xml:space="preserve"><value>{0} résultats. Vérifiez l&apos;éditeur dans l&apos;ID (par ex. « Mozilla.Firefox ») pour choisir le bon programme.</value></data>
+  <data name="Ed_SearchFailed" xml:space="preserve"><value>La recherche a échoué : {0}</value></data>
+  <data name="Ed_HostMemory" xml:space="preserve"><value>Votre PC dispose d&apos;environ {0} Go de mémoire.</value></data>
+  <data name="Ed_MemoryValue" xml:space="preserve"><value>{0} Go ({1} Mo)</value></data>
+  <data name="Ed_MemoryDefault" xml:space="preserve"><value>Valeur par défaut de Windows : {0} Go</value></data>
+  <data name="Ed_IssuesNone" xml:space="preserve"><value>Tout est en ordre – cette configuration peut être démarrée.</value></data>
+  <data name="Ed_IssuesErrors" xml:space="preserve"><value>{0} erreur(s), {1} remarque(s) – les erreurs doivent être corrigées avant le démarrage.</value></data>
+  <data name="Ed_IssuesWarnings" xml:space="preserve"><value>{0} remarque(s) – le bac à sable peut tout de même être démarré.</value></data>
+  <data name="Ed_FoldersNone" xml:space="preserve"><value>Aucun dossier partagé pour l&apos;instant. Le bac à sable est alors entièrement séparé de vos fichiers.</value></data>
+  <data name="Ed_FoldersOne" xml:space="preserve"><value>1 dossier partagé.</value></data>
+  <data name="Ed_FoldersMany" xml:space="preserve"><value>{0} dossiers partagés.</value></data>
+  <data name="Badge_Internet" xml:space="preserve"><value>Internet</value></data>
+  <data name="Badge_InternetTip" xml:space="preserve"><value>Le bac à sable a accès au réseau et à Internet.</value></data>
+  <data name="Badge_Offline" xml:space="preserve"><value>Hors ligne</value></data>
+  <data name="Badge_OfflineTip" xml:space="preserve"><value>Le bac à sable n&apos;a pas accès au réseau.</value></data>
+  <data name="Badge_FolderOne" xml:space="preserve"><value>1 dossier</value></data>
+  <data name="Badge_FolderMany" xml:space="preserve"><value>{0} dossiers</value></data>
+  <data name="Badge_ReadOnly" xml:space="preserve"><value>lecture seule</value></data>
+  <data name="Badge_ReadWrite" xml:space="preserve"><value>lecture et écriture</value></data>
+  <data name="Badge_Writable" xml:space="preserve"><value>modifiable</value></data>
+  <data name="Badge_WritableTip" xml:space="preserve"><value>Au moins un dossier peut être modifié depuis le bac à sable.</value></data>
+  <data name="Badge_NoClipboard" xml:space="preserve"><value>Pas de presse-papiers</value></data>
+  <data name="Badge_NoClipboardTip" xml:space="preserve"><value>Le copier-coller avec le PC est désactivé.</value></data>
+  <data name="Badge_Protected" xml:space="preserve"><value>Protégé</value></data>
+  <data name="Badge_ProtectedTip" xml:space="preserve"><value>La fenêtre du bac à sable s&apos;exécute avec une isolation supplémentaire.</value></data>
+  <data name="Badge_MicTip" xml:space="preserve"><value>Le bac à sable peut utiliser le microphone.</value></data>
+  <data name="Badge_CamTip" xml:space="preserve"><value>Le bac à sable peut utiliser la caméra.</value></data>
+  <data name="Badge_PrinterTip" xml:space="preserve"><value>Les imprimantes du PC sont disponibles dans le bac à sable.</value></data>
+  <data name="Badge_ProgramOne" xml:space="preserve"><value>1 programme</value></data>
+  <data name="Badge_ProgramMany" xml:space="preserve"><value>{0} programmes</value></data>
+  <data name="Badge_ProgramsTip" xml:space="preserve"><value>Installé automatiquement au démarrage :</value></data>
+  <data name="Badge_MemoryTip" xml:space="preserve"><value>Valeur de mémoire personnalisée.</value></data>
+  <data name="Ln_Modified" xml:space="preserve"><value>Modifié le {0}</value></data>
+  <data name="Ln_StatusNotEnabled" xml:space="preserve"><value>Windows Sandbox n&apos;est pas activé</value></data>
+  <data name="Ln_StatusRunning" xml:space="preserve"><value>Un bac à sable est en cours d&apos;exécution</value></data>
+  <data name="Ln_StatusReady" xml:space="preserve"><value>Prêt</value></data>
+  <data name="Ln_LoadErrors" xml:space="preserve"><value>{0} configuration(s) n&apos;ont pas pu être lues.</value></data>
+  <data name="Ln_MayTakeMoment" xml:space="preserve"><value>Cela peut prendre un moment.</value></data>
+  <data name="Ln_CannotStart" xml:space="preserve"><value>Impossible de démarrer « {0} »</value></data>
+  <data name="Ln_EditorNotFound" xml:space="preserve"><value>L&apos;éditeur Sandcastle est introuvable. Il doit se trouver dans le même dossier que le lanceur.</value></data>
+  <data name="Ln_ShortcutCreated" xml:space="preserve"><value>Raccourci « {0} » créé sur le bureau. Un double-clic démarre directement le bac à sable.</value></data>
+  <data name="Ln_ShortcutFailed" xml:space="preserve"><value>Le raccourci n&apos;a pas pu être créé :
+{0}</value></data>
+  <data name="Ln_OpenWsbDialogTitle" xml:space="preserve"><value>Démarrer un fichier Windows Sandbox</value></data>
+  <data name="Ln_RunUsage" xml:space="preserve"><value>Utilisation : Sandcastle.Launcher.exe --run &lt;nom ou ID de la configuration&gt;</value></data>
+  <data name="Ln_RunNotFound" xml:space="preserve"><value>La configuration « {0} » est introuvable. A-t-elle été supprimée ?</value></data>
+  <data name="Session_Running" xml:space="preserve"><value>« {0} » est en cours d&apos;exécution.</value></data>
+  <data name="Session_Ended" xml:space="preserve"><value>« {0} » a été fermé ({1}).</value></data>
+  <data name="Session_NotStarted" xml:space="preserve"><value>« {0} » n&apos;a pas démarré. Vérifiez si une fenêtre Windows Sandbox affiche une erreur.</value></data>
+  <data name="Ed_Backup" xml:space="preserve"><value>Sauvegarder les configurations…</value></data>
+  <data name="Ed_BackupTip" xml:space="preserve"><value>Enregistrer toutes les configurations dans un seul fichier .zip, par exemple pour les transférer sur un autre PC. Les programmes téléchargés ne sont pas inclus ; ils sont retéléchargés si nécessaire.</value></data>
+  <data name="Ed_Restore" xml:space="preserve"><value>Restaurer une sauvegarde…</value></data>
+  <data name="Ed_RestoreTip" xml:space="preserve"><value>Restaurer des configurations à partir d'une sauvegarde Sandcastle (.zip)</value></data>
+  <data name="Common_BackupFilter" xml:space="preserve"><value>Sauvegarde Sandcastle (*.zip)|*.zip</value></data>
+  <data name="Ed_BackupTitle" xml:space="preserve"><value>Sauvegarde</value></data>
+  <data name="Ed_BackupDialogTitle" xml:space="preserve"><value>Sauvegarder les configurations</value></data>
+  <data name="Ed_BackupNothing" xml:space="preserve"><value>Il n'y a encore aucune configuration enregistrée à sauvegarder.</value></data>
+  <data name="Ed_StatusBackedUp" xml:space="preserve"><value>Configurations sauvegardées : {0} – {1}</value></data>
+  <data name="Ed_BackupFailed" xml:space="preserve"><value>La sauvegarde n'a pas pu être créée :
+
+{0}</value></data>
+  <data name="Ed_RestoreTitle" xml:space="preserve"><value>Restaurer</value></data>
+  <data name="Ed_RestoreDialogTitle" xml:space="preserve"><value>Restaurer une sauvegarde Sandcastle</value></data>
+  <data name="Ed_RestoreFailed" xml:space="preserve"><value>La sauvegarde n'a pas pu être restaurée :
+
+{0}</value></data>
+  <data name="Ed_RestoreEmpty" xml:space="preserve"><value>La sauvegarde ne contient aucune configuration lisible.</value></data>
+  <data name="Ed_RestoreConflict" xml:space="preserve"><value>{0} des {1} configurations de la sauvegarde existent déjà.
+
+Oui – remplacer les configurations existantes par les versions sauvegardées
+Non – les restaurer en tant que copies à côté des existantes
+Annuler – ne rien restaurer</value></data>
+  <data name="Ed_RestoreSkipped" xml:space="preserve"><value>Certaines entrées de la sauvegarde n'ont pas pu être lues et ont été ignorées :</value></data>
+  <data name="Ed_StatusRestored" xml:space="preserve"><value>Configurations restaurées : {0} (depuis {1})</value></data>
+  <data name="Backup_NotABackup" xml:space="preserve"><value>Ce fichier n'est pas une sauvegarde Sandcastle.</value></data>
+  <data name="Backup_TooNew" xml:space="preserve"><value>Cette sauvegarde a été créée par une version plus récente de Sandcastle. Mettez Sandcastle à jour pour la restaurer.</value></data>
+  <data name="Backup_TooManyProfiles" xml:space="preserve"><value>La sauvegarde contient plus de {0} configurations ; les autres ont été ignorées.</value></data>
+  <data name="Backup_EntryTooLarge" xml:space="preserve"><value>L'entrée est trop volumineuse pour une configuration.</value></data>
+  <data name="Ed_SaveFailed" xml:space="preserve"><value>Échec de l'enregistrement :
+{0}</value></data>
+  <data name="Ed_ExportFailed" xml:space="preserve"><value>Échec de l'exportation :
+{0}</value></data>
+  <data name="Ed_ImportedFrom" xml:space="preserve"><value>Importé depuis {0}</value></data>
+  <data name="About_Title" xml:space="preserve"><value>À propos de Sandcastle</value></data>
+  <data name="About_ButtonTip" xml:space="preserve"><value>À propos de Sandcastle : version, licence et informations système (F1)</value></data>
+  <data name="About_Tagline" xml:space="preserve"><value>L'interface qui manque à Windows Sandbox.</value></data>
+  <data name="About_Version" xml:space="preserve"><value>Version {0}</value></data>
+  <data name="About_VersionLabel" xml:space="preserve"><value>Version</value></data>
+  <data name="About_Runtime" xml:space="preserve"><value>Runtime</value></data>
+  <data name="About_Windows" xml:space="preserve"><value>Windows</value></data>
+  <data name="About_Sandbox" xml:space="preserve"><value>Windows Sandbox</value></data>
+  <data name="About_SandboxOn" xml:space="preserve"><value>activé</value></data>
+  <data name="About_SandboxOff" xml:space="preserve"><value>non activé</value></data>
+  <data name="About_License" xml:space="preserve"><value>Sandcastle est un logiciel libre sous licence GNU General Public License, version 3 ou ultérieure : vous pouvez l'utiliser, le partager et le modifier. Il est fourni sans aucune garantie.</value></data>
+  <data name="About_ShowLicense" xml:space="preserve"><value>Licence</value></data>
+  <data name="About_Website" xml:space="preserve"><value>Site du projet</value></data>
+  <data name="About_CopyInfo" xml:space="preserve"><value>Copier les infos</value></data>
+  <data name="About_CopyInfoTip" xml:space="preserve"><value>Copier la version et les informations système, par exemple pour signaler un problème</value></data>
+  <data name="About_Copied" xml:space="preserve"><value>Copié.</value></data>
+</root>

@@ -1,0 +1,91 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (c) 2026 LostPing
+#
+# Release pipeline: push a tag v<version> (e.g. created with .\build.ps1 -Bump minor -Tag) and this workflow
+#   1. checks that the tag matches <Version> in Directory.Build.props,
+#   2. builds .zip, .7z and the setup .exe,
+#   3. creates the GitHub release with these files and SHA256SUMS.txt,
+#   4. creates the winget manifests and - if the secret WINGET_TOKEN is set - submits them as a pull request
+#      to microsoft/winget-pkgs. Pre-releases (v2.0.0-beta.1) are not submitted to winget.
+#
+# WINGET_TOKEN: a classic GitHub token with the "public_repo" scope of the account that owns the fork of
+# microsoft/winget-pkgs (wingetcreate creates the fork if needed).
+
+name: Release
+
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '11.0.x'
+
+      - name: Read version
+        id: version
+        shell: pwsh
+        run: |
+          $m = [regex]::Match((Get-Content Directory.Build.props -Raw), '<Version>([^<]+)</Version>')
+          $version = $m.Groups[1].Value
+          if ("v$version" -ne $env:GITHUB_REF_NAME) {
+            throw "Tag $env:GITHUB_REF_NAME does not match <Version>$version</Version> in Directory.Build.props."
+          }
+          "version=$version" >> $env:GITHUB_OUTPUT
+          "prerelease=$($version.Contains('-').ToString().ToLowerInvariant())" >> $env:GITHUB_OUTPUT
+
+      - name: Install Inno Setup
+        shell: pwsh
+        run: |
+          if (-not (Test-Path "${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe") -and -not (Test-Path "$env:ProgramFiles\Inno Setup 7\ISCC.exe")) {
+            choco install innosetup --no-progress -y
+          }
+
+      - name: Build release files
+        shell: pwsh
+        run: .\build.ps1 -Clean -Package both -Installer
+
+      - name: Create GitHub release
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          $flags = @('--title', "Sandcastle ${{ steps.version.outputs.version }}", '--generate-notes')
+          if ('${{ steps.version.outputs.prerelease }}' -eq 'true') { $flags += '--prerelease' }
+          $files = Get-ChildItem artifacts\release -File | ForEach-Object FullName
+          gh release create $env:GITHUB_REF_NAME @files @flags
+
+      - name: Create winget manifests
+        id: winget
+        shell: pwsh
+        run: |
+          $dir = .\winget\New-WingetManifests.ps1 -Version '${{ steps.version.outputs.version }}' `
+            -RepositoryUrl '${{ github.server_url }}/${{ github.repository }}' | Select-Object -Last 1
+          "dir=$dir" >> $env:GITHUB_OUTPUT
+
+      - name: Keep winget manifests
+        uses: actions/upload-artifact@v4
+        with:
+          name: winget-manifests-${{ steps.version.outputs.version }}
+          path: ${{ steps.winget.outputs.dir }}
+
+      - name: Submit to winget
+        if: steps.version.outputs.prerelease == 'false'
+        shell: pwsh
+        env:
+          WINGET_TOKEN: ${{ secrets.WINGET_TOKEN }}
+        run: |
+          if (-not $env:WINGET_TOKEN) {
+            Write-Host '::notice::WINGET_TOKEN is not set - manifests were created but not submitted.'
+            exit 0
+          }
+          Invoke-WebRequest https://aka.ms/wingetcreate/latest -OutFile wingetcreate.exe
+          .\wingetcreate.exe submit --token $env:WINGET_TOKEN '${{ steps.winget.outputs.dir }}'

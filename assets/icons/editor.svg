@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- Sandcastle Editor icon (32–256 px). Amber tile = editor, pencil = edit. -->
+  <defs>
+    <linearGradient id="tile" x1="0" y1="0" x2="0" y2="256" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#F9BE55"/><stop offset="1" stop-color="#DE7426"/></linearGradient>
+    <linearGradient id="sand" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F7D78F"/><stop offset="1" stop-color="#DBA24C"/></linearGradient>
+    <path id="castle" d="M36 214 V84 H48 V96 H58 V84 H70 V96 H80 V84 H92 V132 H106 V70 H117 V80 H124 V70 H132 V80 H139 V70 H150 V132 H164 V84 H176 V96 H186 V84 H198 V96 H208 V84 H220 V214 Z"/>
+  </defs>
+  <rect x="16" y="16" width="224" height="224" rx="54" fill="url(#tile)"/>
+  <path d="M16 170 Q128 138 240 170 V186 A54 54 0 0 1 186 240 H70 A54 54 0 0 1 16 186 Z" fill="url(#sand)"/>
+  <g transform="translate(118 178) scale(0.6) translate(-128 -214)">
+    <use href="#castle" fill="url(#sand)"/>
+    <g fill="#8A5A1C" opacity="0.18"><rect x="80" y="96" width="12" height="118"/><rect x="139" y="80" width="11" height="134"/><rect x="208" y="96" width="12" height="118"/></g>
+    <g fill="#B9832F" opacity="0.55"><circle cx="52" cy="150" r="2.5"/><circle cx="72" cy="178" r="2"/><circle cx="118" cy="148" r="2.5"/><circle cx="176" cy="160" r="2"/><circle cx="196" cy="186" r="2.5"/><circle cx="100" cy="196" r="2"/><circle cx="160" cy="112" r="2"/></g>
+    <g fill="#9C6A2A"><rect x="60" y="118" width="9" height="22" rx="4.5"/><rect x="187" y="118" width="9" height="22" rx="4.5"/><rect x="124" y="92" width="8" height="18" rx="4"/></g>
+    <path d="M114 214 V188 A14 14 0 0 1 142 188 V214 Z" fill="#6B4318"/>
+    <rect x="126" y="30" width="4" height="42" fill="#6B4318"/>
+    <path d="M130 30 L162 41 L130 52 Z" fill="#fff"/>
+  </g>
+  <g fill="#fff" transform="rotate(-45 190 70)"><rect x="174" y="62" width="30" height="16" rx="2"/><path d="M174 62 L158 70 L174 78 Z"/><rect x="207" y="62" width="8" height="16" rx="3" opacity="0.75"/></g>
+</svg>

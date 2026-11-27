@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <UseWPF>true</UseWPF>
+    <RootNamespace>Sandcastle.Editor</RootNamespace>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <!-- Generated from assets/icons/*.svg by assets/icons/build-icons.ps1 -->
+    <ApplicationIcon>Assets\editor.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <Resource Include="Assets\editor.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Sandcastle.Core\Sandcastle.Core.csproj" />
+    <ProjectReference Include="..\Sandcastle.UI\Sandcastle.UI.csproj" />
+  </ItemGroup>
+</Project>
